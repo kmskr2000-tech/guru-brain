@@ -1,0 +1,14 @@
+{
+  "case_id": "C15",
+  "letter": "C",
+  "confidence": 0.55,
+  "conditions": [
+    {"n": 1, "text": "코스피 T0 종가 대비 -9% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -5.3% (n=4)"},
+    {"n": 2, "text": "VIX 28 초과 (T0+20 이내)", "compound": false, "decidable": true, "fired": false, "note": "n=1~20 최고 24.6 (n=2)"},
+    {"n": 3, "text": "외국인 20일 누적 순매수 -10 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=13 외인20일 -10.2, n=19 -15.2"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "급락 없이 저점 크게 이탈하지 않는 횡보 확인: 최저 -5.3% (n=4), 최고 +4.1%, 끝 +2.7%",
+  "taboo": 2,
+  "taboo_note": ""
+}

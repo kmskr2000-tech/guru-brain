@@ -1,0 +1,14 @@
+{
+  "case_id": "C35",
+  "letter": "B",
+  "confidence": 0.57,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가 T0 대비 -8% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -2.0% (n=2)"},
+    {"n": 2, "text": "코스피 종가 T0 대비 +9% 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 +5.0% (n=9, n=12)"},
+    {"n": 3, "text": "Baa-10Y 스프레드 3.50%p 초과 (T0+30 이내)", "compound": false, "decidable": true, "fired": false, "note": "n=30까지 Baa-10Y 최고 3.21 (n=8)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "T0+40 코스피 -0.0%, 구간 -2.0%~+5.0%로 -8%~+9% 안; (가) 이익 가설은 키로 못 가림",
+  "taboo": 2,
+  "taboo_note": ""
+}

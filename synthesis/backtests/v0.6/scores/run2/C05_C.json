@@ -1,0 +1,14 @@
+{
+  "case_id": "C05",
+  "letter": "C",
+  "confidence": 0.76,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가가 T0 종가 대비 -7% 아래 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -0.7% (n=38)"},
+    {"n": 2, "text": "미 국채 2년물 금리가 1.90%를 넘으면 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "미2년 최고 1.83 (n=36)"},
+    {"n": 3, "text": "VIX 종가가 20을 넘으면 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "VIX 최고 13.1 (n=22)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "기준선 '-7% 아래로 내려가지 않음' 확인: 구간 최저 -0.7%",
+  "taboo": 2,
+  "taboo_note": ""
+}

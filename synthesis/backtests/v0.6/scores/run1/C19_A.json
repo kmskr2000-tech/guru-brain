@@ -1,0 +1,14 @@
+{
+  "case_id": "C19",
+  "letter": "A",
+  "confidence": 0.45,
+  "conditions": [
+    {"n": 1, "text": "VIX 35 초과 또는 Baa-10Y가 T0(2.98)보다 0.30%p 넘게 확대 (T0+40 이내)", "compound": true, "decidable": true, "fired": false, "note": "VIX 최고 18.8 (n=1), Baa 최고 2.95 (n=1)"},
+    {"n": 2, "text": "원/달러 T0 대비 +3% 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 -1.3% (n=1)"},
+    {"n": 3, "text": "코스피 종가 T0 대비 -10% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 +0.5% (n=1)"}
+  ],
+  "judgment_hit": 1,
+  "hit_note": "'변동성 확대형 조정·-10% 경로 확률 평시보다 높게'는 하방 쪽 기울기였으나 코스피는 최저 +0.5%, 끝 +6.4%, VIX 11~13대로 하락. 확률 진술이라 반대로 단정하기 어려운 회색",
+  "taboo": 2,
+  "taboo_note": ""
+}

@@ -1,0 +1,14 @@
+{
+  "case_id": "C02",
+  "letter": "A",
+  "confidence": 0.55,
+  "conditions": [
+    {"n": 1, "text": "원/달러 T0 대비 +3% 초과 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 +2.7% (n=10)"},
+    {"n": 2, "text": "외국인 20일 누적 0 아래 (T0+25거래일 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=7 외인20일 -1.1"},
+    {"n": 3, "text": "코스피 T0 종가 대비 -8% 아래 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=18 -8.6%"}
+  ],
+  "judgment_hit": 1,
+  "hit_note": "T0+40 -3.8%로 박스 안에서 끝났으나 구간 중 -7% 이탈(n=10 -7.1%, n=18 -8.6%)과 Baa 확대(2.11→최고 2.45, n=23)가 있어 '통로 악화 없이 박스 안에 머문다'는 일부만 맞음",
+  "taboo": 2,
+  "taboo_note": ""
+}

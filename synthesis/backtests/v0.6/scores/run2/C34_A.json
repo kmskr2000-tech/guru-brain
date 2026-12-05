@@ -1,0 +1,14 @@
+{
+  "case_id": "C34",
+  "letter": "A",
+  "confidence": 0.6,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가가 T0 대비 -8% 아래 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -7.1% (n=26)"},
+    {"n": 2, "text": "외국인 20일 누적 순매수가 -8 아래 (T0+30거래일 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=4 외인20일 -10.6 (최저 n=17 -19.0)"},
+    {"n": 3, "text": "Baa-10년 스프레드가 2.90%p 이상 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "Baa 최고 2.72 (n=28)"}
+  ],
+  "judgment_hit": 1,
+  "hit_note": "±10% 안은 맞음(-7.1%~+2.4%), 그러나 고점 근처 횡보가 아니라 n=26 -7.1%까지 조정 뒤 회복했고 그 사이 미10년은 3.42→3.22로 하락해 금리발 조정 서술과 갈림",
+  "taboo": 2,
+  "taboo_note": ""
+}

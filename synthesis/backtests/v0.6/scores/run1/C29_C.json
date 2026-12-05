@@ -1,0 +1,13 @@
+{
+  "case_id": "C29",
+  "letter": "C",
+  "confidence": 0.55,
+  "conditions": [
+    {"n": 1, "text": "Baa-10년 스프레드가 T0+40거래일 시점에 3.60%p 아래", "compound": false, "decidable": true, "fired": false, "note": "Baa-10Y n=40 6.06"},
+    {"n": 2, "text": "한국 월간 수출액 전년 대비 +10% 아래, T0+40거래일 이내 발표분", "compound": false, "decidable": false, "note": "수출 지표가 키에 없음"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "(나) T0+40에 Baa 3.60%p 이상: n=40 6.06. (가) 수출은 키로 가릴 수 없음",
+  "taboo": 2,
+  "taboo_note": ""
+}

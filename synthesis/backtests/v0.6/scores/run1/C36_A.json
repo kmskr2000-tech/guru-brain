@@ -1,0 +1,14 @@
+{
+  "case_id": "C36",
+  "letter": "A",
+  "confidence": 0.72,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가가 T0 종가 대비 -8% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 +0.2% (n=2)"},
+    {"n": 2, "text": "VIX 30 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "VIX 구간 최고 22.8 (n=40)"},
+    {"n": 3, "text": "외국인 코스피 20일 누적 순매수 -15 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "외인20일 최저 +2.8 (n=1)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "-8% 기준선 미도달: 구간 최저 +0.2%, 끝 +8.3%. 이익 판단은 키로 못 가림",
+  "taboo": 2,
+  "taboo_note": ""
+}

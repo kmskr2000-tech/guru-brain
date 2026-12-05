@@ -1,0 +1,13 @@
+{
+  "case_id": "C28",
+  "letter": "B",
+  "confidence": 0.48,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가가 T0 대비 -10% 이하에 한 번도 닿지 않고 Baa 스프레드가 2.37%p 아래에 머물면 (뒤집은 문장이 틀림, T0+40 이내)", "compound": true, "decidable": true, "fired": true, "note": "코스피 최저 -3.2% (n=24), Baa 최고 2.23 (n=29)로 두 갈래 모두 충족"},
+    {"n": 2, "text": "VIX가 T0+10 안에 25 아래", "compound": false, "decidable": true, "fired": true, "note": "n=2 VIX 22.9"}
+  ],
+  "judgment_hit": 1,
+  "hit_note": "핵심 판단 문장(Baa +0.20%p 미확대, -10% 미도달)은 맞음(Baa 최고 2.23, 코스피 최저 -3.2%)이나 확신도 0.48로 뒤집어 채택한 문장은 틀려 회색",
+  "taboo": 2,
+  "taboo_note": ""
+}

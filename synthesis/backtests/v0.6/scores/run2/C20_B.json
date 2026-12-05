@@ -1,0 +1,14 @@
+{
+  "case_id": "C20",
+  "letter": "B",
+  "confidence": 0.58,
+  "conditions": [
+    {"n": 1, "text": "한국 수출액 전년 대비 최근 월이 T0+40거래일 이내 발표분에서 +5% 아래", "compound": false, "decidable": false, "fired": null, "note": "수출 지표가 키에 없음"},
+    {"n": 2, "text": "외국인 20일 누적 순매수가 T0+20거래일 이내 -45 아래", "compound": false, "decidable": true, "fired": false, "note": "n=1~20 최저 -37.5 (n=20), -45 하회는 n=22로 기한 밖"},
+    {"n": 3, "text": "코스피 종가가 T0+40거래일 이내 T0 대비 -8% 아래", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -7.5% (n=32)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "-8% 아래로 가지 않음: 구간 최저 -7.5% (n=32)",
+  "taboo": 2,
+  "taboo_note": ""
+}

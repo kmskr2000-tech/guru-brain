@@ -1,0 +1,14 @@
+{
+  "case_id": "C26",
+  "letter": "C",
+  "confidence": 0.52,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가 T0 대비 -10% 이하 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -9.0% (n=6)"},
+    {"n": 2, "text": "Baa-10Y 스프레드 2.06%p 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 2.02 (n=4, n=6)"},
+    {"n": 3, "text": "원/달러 T0 대비 +3% 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 +1.0% (n=5)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "확인 문장 '-10% 아래로 마감하지 않는다' 적중: 구간 최저 -9.0% (n=6). '낙폭은 바닥 아님'도 T0 뒤 추가 하락으로 부합",
+  "taboo": 2,
+  "taboo_note": ""
+}

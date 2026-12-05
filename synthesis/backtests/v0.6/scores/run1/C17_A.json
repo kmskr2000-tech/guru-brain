@@ -1,0 +1,14 @@
+{
+  "case_id": "C17",
+  "letter": "A",
+  "confidence": 0.58,
+  "conditions": [
+    {"n": 1, "text": "한국 수출 전년 대비 최근 월 +5% 아래 (T0+40 이내 발표분)", "compound": false, "decidable": false, "note": "수출 지표가 키에 없음"},
+    {"n": 2, "text": "코스피 종가 T0 대비 -8% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 +0.4% (n=1)"},
+    {"n": 3, "text": "외국인 20일 누적 순매수 -5 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=28 외인20일 -7.4 (n=27 -5.0은 경계)"}
+  ],
+  "judgment_hit": 1,
+  "hit_note": "상승 국면 지속은 맞음(최고 +16.4%, 끝 +12.3%), '기울기 평평해짐'은 빗나감(n=20~32 가속). 외국인 흐름 꺾인 뒤 n=32 이후 되밀림은 일부 부합",
+  "taboo": 2,
+  "taboo_note": ""
+}

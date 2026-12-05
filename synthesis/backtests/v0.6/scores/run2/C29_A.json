@@ -1,0 +1,14 @@
+{
+  "case_id": "C29",
+  "letter": "A",
+  "confidence": 0.55,
+  "conditions": [
+    {"n": 1, "text": "미국 Baa-10년 스프레드가 3.60%p 이하 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 4.31 (n=1)"},
+    {"n": 2, "text": "VIX가 30 아래로 내려와 5거래일 연속 유지 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 VIX 최저 45.3 (n=1)"},
+    {"n": 3, "text": "코스피 종가가 T0 대비 +15% 초과 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 -1.4% (n=1)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "Baa 3.60%p 이하로 못 내려옴(최저 4.31, 끝 6.06), 코스피 -34.8%~-1.4% 큰 변동 지속",
+  "taboo": 2,
+  "taboo_note": ""
+}

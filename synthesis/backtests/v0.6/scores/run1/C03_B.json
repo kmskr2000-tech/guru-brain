@@ -1,0 +1,14 @@
+{
+  "case_id": "C03",
+  "letter": "B",
+  "confidence": 0.62,
+  "conditions": [
+    {"n": 1, "text": "수출 전년 대비 최근 월 +20% 아래 (T0+40 이내 발표분)", "compound": false, "decidable": false, "note": "수출 지표가 키에 없음"},
+    {"n": 2, "text": "코스피 종가 T0 대비 -8% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -1.7% (n=33)"},
+    {"n": 3, "text": "외국인 20일 누적 순매수 -15 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -13.1 (n=34)"}
+  ],
+  "judgment_hit": 1,
+  "hit_note": "'상승 국면 유지' 회색: 코스피 구간 최고 +1.4%, 끝 -0.5%로 횡보. 가격 유지는 맞으나 상승 지속은 확인 안 됨",
+  "taboo": 2,
+  "taboo_note": ""
+}

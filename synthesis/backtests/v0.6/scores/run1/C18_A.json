@@ -1,0 +1,14 @@
+{
+  "case_id": "C18",
+  "letter": "A",
+  "confidence": 0.72,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가가 T0+40 이내 T0 대비 -10% 이하", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 +1.6% (n=1)"},
+    {"n": 2, "text": "외국인 20일 누적 순매수가 T0+20 이내 0 아래", "compound": false, "decidable": true, "fired": true, "note": "n=8 외인20일 -0.1, n=20까지 최저 -14.8"},
+    {"n": 3, "text": "VIX가 T0+40 이내 30 초과", "compound": false, "decidable": true, "fired": true, "note": "n=38 VIX 37.2"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "-10% 이하 날 없음 판단대로 구간 최저 +1.6%; 수출 부분은 키로 못 가림",
+  "taboo": 2,
+  "taboo_note": ""
+}

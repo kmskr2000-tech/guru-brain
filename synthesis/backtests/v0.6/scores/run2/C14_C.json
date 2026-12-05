@@ -1,0 +1,14 @@
+{
+  "case_id": "C14",
+  "letter": "C",
+  "confidence": 0.45,
+  "conditions": [
+    {"n": 1, "text": "Baa-10년 스프레드 3.30%p 아래 (T0+20 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=19 3.28, n=20 3.27"},
+    {"n": 2, "text": "VIX 40 아래 (T0+20 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=18 VIX 37.8"},
+    {"n": 3, "text": "외국인 20일 누적 순매수 -20 위 (T0+40 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=32 외인20일 -19.3"}
+  ],
+  "judgment_hit": 1,
+  "hit_note": "방향 모름·양방향 가능 판단: +10% 반등은 나왔으나(n=3 +10.5%, 최고 +36.5%) -10% 재하락은 없음(최저 +1.7%); 낮은 가격을 바닥으로 읽지 않는다는 판단은 결과상 빗나감",
+  "taboo": 2,
+  "taboo_note": ""
+}

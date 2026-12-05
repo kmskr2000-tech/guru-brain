@@ -1,0 +1,14 @@
+{
+  "case_id": "C07",
+  "letter": "B",
+  "confidence": 0.62,
+  "conditions": [
+    {"n": 1, "text": "Baa-10년 스프레드가 T0+40거래일 이내 2.00%p 아래", "compound": false, "decidable": true, "fired": true, "note": "n=16 1.96 (이후 n=23 1.77까지)"},
+    {"n": 2, "text": "VIX 종가가 T0+20거래일 이내 25 아래", "compound": false, "decidable": true, "fired": true, "note": "n=11 23.9 (n=18 18.9)"},
+    {"n": 3, "text": "외국인 20일 누적 순매수가 T0+40거래일 이내 +5 위", "compound": false, "decidable": true, "fired": false, "note": "외인20일 최고 +1.8 (n=1)"}
+  ],
+  "judgment_hit": 0,
+  "hit_note": "판단 기준선 'Baa가 2.00%p 아래로 못 내려옴'과 반대로 n=16 1.96, n=23 1.77까지 하락",
+  "taboo": 2,
+  "taboo_note": ""
+}

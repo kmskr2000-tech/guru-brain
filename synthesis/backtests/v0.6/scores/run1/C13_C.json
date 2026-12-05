@@ -1,0 +1,13 @@
+{
+  "case_id": "C13",
+  "letter": "C",
+  "confidence": 0.58,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가가 T0+40 동안 한 번도 T0 대비 ±10%에 닿지 않으면", "compound": false, "decidable": true, "fired": false, "note": "n=2 -10.5%로 -10% 접촉, 최저 -23.2% (n=10)"},
+    {"n": 2, "text": "코스피 20일 실현변동성(연율)이 T0+20 시점에 25% 아래", "compound": false, "decidable": false, "note": "실현변동성 열이 키에 없음"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "T0+40 안에 -10% 종가 접촉: n=2 -10.5%, n=10 -23.2%",
+  "taboo": 2,
+  "taboo_note": ""
+}

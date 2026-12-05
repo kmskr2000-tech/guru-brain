@@ -1,0 +1,14 @@
+{
+  "case_id": "C10",
+  "letter": "B",
+  "confidence": 0.55,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가 T0+40거래일 이내 T0 대비 -9% 아래", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -3.2% (n=8)"},
+    {"n": 2, "text": "원/달러 종가 T0+40거래일 이내 T0 대비 +3% 초과", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 +2.0% (n=38·40)"},
+    {"n": 3, "text": "Baa-10년 스프레드 T0+40거래일 이내 2.20%p 초과", "compound": false, "decidable": true, "fired": true, "note": "n=9 2.22, n=15 2.26"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "T0+40 종가 +2.8%로 -9%~+9% 범위 안; (가) 이익은 키로 가릴 수 없음",
+  "taboo": 2,
+  "taboo_note": ""
+}

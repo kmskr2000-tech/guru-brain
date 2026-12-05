@@ -1,0 +1,14 @@
+{
+  "case_id": "C14",
+  "letter": "B",
+  "confidence": 0.55,
+  "conditions": [
+    {"n": 1, "text": "미국 Baa-10년 스프레드가 T0+20 시점에 3.50%p 아래", "compound": false, "decidable": true, "fired": true, "note": "n=20 Baa 3.27"},
+    {"n": 2, "text": "VIX가 T0+25 이내 40 아래 마감", "compound": false, "decidable": true, "fired": true, "note": "n=18 VIX 37.8"},
+    {"n": 3, "text": "코스피 종가 T0 대비 +15% 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=4 +17.0%"}
+  ],
+  "judgment_hit": 0,
+  "hit_note": "(나) T0+20 시점 Baa 3.50 이상 유지 주장과 반대: n=20 3.27; (가)는 판별 불가로 열어 둠",
+  "taboo": 2,
+  "taboo_note": ""
+}

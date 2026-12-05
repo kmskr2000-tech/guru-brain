@@ -1,0 +1,14 @@
+{
+  "case_id": "C15",
+  "letter": "C",
+  "confidence": 0.50,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가 T0 대비 -10% 아래 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -5.3% (n=4)"},
+    {"n": 2, "text": "외국인 20일 누적 -5 아래 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=10 외인20일 -5.3, 최저 -15.2 (n=19)"},
+    {"n": 3, "text": "코스피 종가 T0 대비 +8% 초과 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 +4.1% (n=35)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "-10% 선 깨지 않음(최저 -5.3%), T0+40 +2.7%로 -8%~+8% 박스에서 끝남",
+  "taboo": 2,
+  "taboo_note": ""
+}

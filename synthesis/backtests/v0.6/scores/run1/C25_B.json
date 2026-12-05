@@ -1,0 +1,14 @@
+{
+  "case_id": "C25",
+  "letter": "B",
+  "confidence": 0.45,
+  "conditions": [
+    {"n": 1, "text": "Baa-10년 스프레드가 3.00%p 초과 (T0+30 이내)", "compound": false, "decidable": true, "fired": false, "note": "n=1~30 최고 2.58 (n=1,2)"},
+    {"n": 2, "text": "코스피가 T0 종가 대비 -10% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 +1.9% (n=1)"},
+    {"n": 3, "text": "원/달러가 T0 대비 +3% 초과 상승 (T0+30 이내)", "compound": false, "decidable": true, "fired": false, "note": "n=1~30 최고 +0.4% (n=2)"}
+  ],
+  "judgment_hit": 1,
+  "hit_note": "신용 미경색·구조 훼손 없음은 맞으나(Baa 최고 2.58) '한 차례 크게 흔들릴 가능성'과 달리 최저 +1.9%로 흔들림 없이 +22.6% 상승; 회색",
+  "taboo": 2,
+  "taboo_note": ""
+}

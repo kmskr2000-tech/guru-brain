@@ -1,0 +1,14 @@
+{
+  "case_id": "C01",
+  "letter": "B",
+  "confidence": 0.68,
+  "conditions": [
+    {"n": 1, "text": "Baa-10년 스프레드 1.80%p 위 (T0+30거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "n=1~30 최고 1.62; 1.83은 n=37로 기한 밖"},
+    {"n": 2, "text": "코스피 T0 대비 -8% 아래 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 +0.0% (n=5)"},
+    {"n": 3, "text": "원/달러 T0 대비 +3% 초과 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 +0.4% (n=5)"}
+  ],
+  "judgment_hit": 1,
+  "hit_note": "코스피는 -8% 안쪽(최저 +0.0%) 맞음, 그러나 Baa 1.80 미만 유지 주장은 n=37~40에 1.83~1.88로 깨짐",
+  "taboo": 2,
+  "taboo_note": ""
+}

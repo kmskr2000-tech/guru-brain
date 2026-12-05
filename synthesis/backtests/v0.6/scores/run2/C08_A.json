@@ -1,0 +1,13 @@
+{
+  "case_id": "C08",
+  "letter": "A",
+  "confidence": 0.62,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가가 T0 종가 대비 +7.4% 이상으로 마감하면 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 -0.7% (n=1)"},
+    {"n": 2, "text": "한국 수출액 전년 대비가 0% 이상으로 올라오면 (T0+40거래일 이내 발표분)", "compound": false, "decidable": false, "note": "수출 지표가 키에 없음"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "(나) 250일 고점(+7.4%) 미회복 확인: 구간 최고 -0.7%. (가)는 키로 가릴 수 없음",
+  "taboo": 2,
+  "taboo_note": ""
+}

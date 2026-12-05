@@ -1,0 +1,14 @@
+{
+  "case_id": "C16",
+  "letter": "A",
+  "confidence": 0.40,
+  "conditions": [
+    {"n": 1, "text": "코스피 T0 종가 대비 -15% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 +0.0% (n=4)"},
+    {"n": 2, "text": "Baa-10년 스프레드 T0 대비 +0.30%p 초과(1.93%p 초과) (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 1.69 (n=9)"},
+    {"n": 3, "text": "원/달러 T0 대비 +3% 초과 상승 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "원달러 구간 최고 +0.0% (n=1)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "Baa 1.39~1.69로 평온, 코스피 0%~+13.2% 범위에서 n=10 +9.8%→n=11 +3.4% 등 큰 일간 진폭 지속, 방향은 유보",
+  "taboo": 2,
+  "taboo_note": ""
+}

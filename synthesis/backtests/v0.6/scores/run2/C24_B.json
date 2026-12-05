@@ -1,0 +1,14 @@
+{
+  "case_id": "C24",
+  "letter": "B",
+  "confidence": 0.45,
+  "conditions": [
+    {"n": 1, "text": "Baa-10Y 3.66%p 아래이고 VIX 25 아래 (T0+20 이내)", "compound": true, "decidable": true, "fired": false, "note": "n=1~20 Baa 최저 3.77 (n=3), VIX 최저 32.1 (n=3)"},
+    {"n": 2, "text": "코스피 종가 T0 대비 -15% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=25 -18.2%, 구간 최저 -32.4% (n=27)"},
+    {"n": 3, "text": "원/달러 T0 대비 +5% 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=12 +5.4%, 구간 최고 +26.3% (n=29)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "'Baa 3.66 아래로 못 내려오는 동안 진폭 큰 구간 지속': Baa 구간 최저 3.77, 코스피 +8.2%~-32.4% 큰 진폭 확인",
+  "taboo": 2,
+  "taboo_note": ""
+}

@@ -1,0 +1,14 @@
+{
+  "case_id": "C22",
+  "letter": "B",
+  "confidence": 0.62,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가가 T0 대비 -8% 아래 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -3.8% (n=21)"},
+    {"n": 2, "text": "외국인 20일 누적 순매수가 0 아래 (T0+30거래일 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=27 외인20일 -1.0"},
+    {"n": 3, "text": "원/달러가 T0 대비 +3% 넘게 상승 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "원달러 최고 +0.8% (n=20)"}
+  ],
+  "judgment_hit": 1,
+  "hit_note": "±10% 안은 맞음(-3.8%~+0.9%), 그러나 상승 추세 지속·높은 수준 횡보 대신 완만한 하락(끝 -2.3%)이라 일부만 맞음",
+  "taboo": 2,
+  "taboo_note": ""
+}

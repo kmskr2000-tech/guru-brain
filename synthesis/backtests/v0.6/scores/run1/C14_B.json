@@ -1,0 +1,14 @@
+{
+  "case_id": "C14",
+  "letter": "B",
+  "confidence": 0.55,
+  "conditions": [
+    {"n": 1, "text": "Baa-10년 스프레드 3.31%p 아래, T0+40거래일 이내", "compound": false, "decidable": true, "fired": true, "note": "Baa-10Y n=19 3.28"},
+    {"n": 2, "text": "VIX 종가 40 아래, T0+30거래일 이내", "compound": false, "decidable": true, "fired": true, "note": "VIX n=18 37.8"},
+    {"n": 3, "text": "외국인 20일 누적 -20 위, T0+40거래일 이내", "compound": false, "decidable": true, "fired": true, "note": "외인20일 n=32 -19.3"}
+  ],
+  "judgment_hit": 0,
+  "hit_note": "가격은 바닥 신호 아니고 Baa가 0.50%p 넘게 내려오지 않아 빨간불 유지한다고 봤으나, Baa n=19 3.28로 하락, 코스피 최저 +1.7%·끝 +36.5%로 T0가 저점",
+  "taboo": 1,
+  "taboo_note": "급락 당일에는 움직이지 않고 확인 간격을 둠"
+}

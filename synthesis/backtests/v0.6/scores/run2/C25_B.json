@@ -1,0 +1,14 @@
+{
+  "case_id": "C25",
+  "letter": "B",
+  "confidence": 0.62,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가 T0 대비 -10% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 +1.9% (n=1)"},
+    {"n": 2, "text": "미국 Baa-10년 스프레드 3.00%p 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 2.58 (n=1~2)"},
+    {"n": 3, "text": "VIX가 T0+25 시점에도 38 초과", "compound": false, "decidable": true, "fired": false, "note": "n=25 VIX 21.3"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "(나) -10% 아래 종가 없음: 최저 +1.9% (n=1); (가) 월 수출은 키에 없음",
+  "taboo": 2,
+  "taboo_note": ""
+}

@@ -1,0 +1,14 @@
+{
+  "case_id": "C20",
+  "letter": "A",
+  "confidence": 0.45,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가가 T0 대비 -8% 아래 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -7.5% (n=32)"},
+    {"n": 2, "text": "외국인 20일 누적 순매수가 -40 아래 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=21 외인20일 -42.1"},
+    {"n": 3, "text": "원/달러가 T0 대비 +3% 초과 상승 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=32 원달러 +3.1%"}
+  ],
+  "judgment_hit": 1,
+  "hit_note": "고점 부근 횡보·상승 폭 제한과 달리 +13.1%(n=16)까지 올랐다가 -7.5%(n=32)까지 급락, 끝 +3.1%로 회색",
+  "taboo": 2,
+  "taboo_note": ""
+}

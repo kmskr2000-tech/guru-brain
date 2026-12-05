@@ -1,0 +1,14 @@
+{
+  "case_id": "C24",
+  "letter": "C",
+  "confidence": 0.55,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가가 T0+40 이내 T0 대비 +12% 이상", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 +8.2% (n=7)"},
+    {"n": 2, "text": "Baa-10년 스프레드가 T0+40 이내 3.30%p 이하", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 3.77 (n=3,5)"},
+    {"n": 3, "text": "외국인 20일 누적 순매수가 T0+40 이내 0 이상", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 -9.7 (n=20)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "+12%에 닿지 못한다는 판단대로 구간 최고 +8.2%; 수출 부분은 키로 못 가림",
+  "taboo": 2,
+  "taboo_note": ""
+}

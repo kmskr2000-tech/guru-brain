@@ -1,0 +1,14 @@
+{
+  "case_id": "C34",
+  "letter": "C",
+  "confidence": 0.52,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가 T0 대비 -8% 아래 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -7.1% (n=26)"},
+    {"n": 2, "text": "외국인 20일 누적 -10 아래 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=4 외인20일 -10.6, 최저 -19.0 (n=17)"},
+    {"n": 3, "text": "코스피 종가 T0 대비 +8% 초과 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 +2.4% (n=39)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "T0+40 종가 +2.1%로 -8%~+8% 박스에서 끝남; (가) 이익은 키로 가릴 수 없음",
+  "taboo": 2,
+  "taboo_note": ""
+}

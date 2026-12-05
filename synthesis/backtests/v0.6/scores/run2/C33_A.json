@@ -1,0 +1,14 @@
+{
+  "case_id": "C33",
+  "letter": "A",
+  "confidence": 0.55,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가가 T0 대비 -10% 이하 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -4.3% (n=29)"},
+    {"n": 2, "text": "Baa-10년 스프레드가 2.45%p 이상 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=28 2.45, n=29 2.48"},
+    {"n": 3, "text": "VIX가 30을 넘으면 (T0+30거래일 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=23 30.1, n=24 36.1"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "코스피 -10%~+10% 안 약세 횡보: 구간 -4.3%~+2.4%, 대부분 T0 아래에서 횡보로 확인(끝 +2.0%)",
+  "taboo": 1,
+  "taboo_note": "핵심 판단에 'Baa가 벌어지는 동안은 반등을 확인으로 읽지 않음'으로 행동 자세 제시"
+}

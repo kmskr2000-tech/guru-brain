@@ -1,0 +1,14 @@
+{
+  "case_id": "C29",
+  "letter": "C",
+  "confidence": 0.4,
+  "conditions": [
+    {"n": 1, "text": "미국 Baa-10년 스프레드가 3.40%p 아래 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 4.31 (n=1)"},
+    {"n": 2, "text": "VIX가 30 아래 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 45.3 (n=1)"},
+    {"n": 3, "text": "코스피 종가가 T0 대비 -15% 아래 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=10 코스피 -15.7%"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "통로 미개선(Baa 4.31→6.06, VIX 45 이상) 속 추가 하락(-34.8%, n=16)과 급반등(n=6 -13.8%→n=8 -5.0%)이 모두 나타남",
+  "taboo": 2,
+  "taboo_note": ""
+}

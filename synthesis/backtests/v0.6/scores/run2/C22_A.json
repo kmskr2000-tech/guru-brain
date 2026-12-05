@@ -1,0 +1,14 @@
+{
+  "case_id": "C22",
+  "letter": "A",
+  "confidence": 0.6,
+  "conditions": [
+    {"n": 1, "text": "한국 월간 수출액 전년 대비가 +10% 위로 올라서면 (T0+40거래일 이내)", "compound": false, "decidable": false, "fired": null, "note": "수출 지표가 키에 없음"},
+    {"n": 2, "text": "코스피 종가가 T0 대비 -8% 이하 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -3.8% (n=21)"},
+    {"n": 3, "text": "외국인 20일 누적이 0 아래로 내려간 뒤에도 코스피 종가가 T0를 넘은 채로 T0+30거래일에 끝나면", "compound": true, "decidable": true, "fired": false, "note": "외인20일 n=27 -1.0으로 0 아래, 그러나 n=30 코스피 -0.9%로 T0 아래"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "(나) 외인20일이 +35.0→음수(n=27)로 꺾이는 사이 코스피가 -3.8%(n=21)까지 조정, -8% 안쪽 유지로 확인. (가)는 키로 가릴 수 없음",
+  "taboo": 2,
+  "taboo_note": ""
+}

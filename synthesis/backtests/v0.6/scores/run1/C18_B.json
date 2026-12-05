@@ -1,0 +1,14 @@
+{
+  "case_id": "C18",
+  "letter": "B",
+  "confidence": 0.55,
+  "conditions": [
+    {"n": 1, "text": "코스피가 T0 종가 대비 -8% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 +1.6% (n=1)"},
+    {"n": 2, "text": "Baa-10년 스프레드가 2.60%p 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 2.27 (n=23)"},
+    {"n": 3, "text": "VIX가 30 초과 (T0+20 이내)", "compound": false, "decidable": true, "fired": false, "note": "n=1~20 VIX 최고 25.2 (n=14)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "T0+40 시점 -8% 이내 이상 판단대로 n=40 +13.0%, 구간 최저 +1.6%",
+  "taboo": 1,
+  "taboo_note": "반등이 길었던 만큼 단기 출렁임은 대가로 받아야 함"
+}

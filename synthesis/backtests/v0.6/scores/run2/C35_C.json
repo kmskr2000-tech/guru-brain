@@ -1,0 +1,14 @@
+{
+  "case_id": "C35",
+  "letter": "C",
+  "confidence": 0.64,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가 T0 대비 -8% 아래 마감 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -2.0% (n=2)"},
+    {"n": 2, "text": "Baa-10Y 스프레드 3.51%p 위 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "Baa-10Y 최고 3.21 (n=8)"},
+    {"n": 3, "text": "외국인 20일 누적 순매수 -5 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=39 외인20일 -5.1, n=40 -5.5"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "(나) -8% 이하 마감 없음, 구간 최저 -2.0% (n=2); (가)는 키로 못 가림",
+  "taboo": 2,
+  "taboo_note": ""
+}

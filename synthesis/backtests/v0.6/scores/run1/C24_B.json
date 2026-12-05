@@ -1,0 +1,14 @@
+{
+  "case_id": "C24",
+  "letter": "B",
+  "confidence": 0.55,
+  "conditions": [
+    {"n": 1, "text": "Baa 스프레드가 T0 값보다 0.30%p 이상 좁아지고 VIX가 25 아래 (T0+20 이내)", "compound": true, "decidable": true, "fired": false, "note": "n=1~20 Baa 최저 3.77 (기준 3.36 이하 미달), VIX 최저 32.1"},
+    {"n": 2, "text": "외국인 20일 누적 순매수가 0 위 (T0+30 이내)", "compound": false, "decidable": true, "fired": false, "note": "n=1~30 외인20일 최고 -9.7 (n=20)"},
+    {"n": 3, "text": "원/달러가 T0 대비 -4% 넘게 하락 (T0+30 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -3.4% (n=1)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "통로 막힘 지속(Baa 5.60까지 확대, VIX 30 이상 유지)과 추가 -10% 이하 가능성대로 n=17 -10.5%, 최저 -32.4%",
+  "taboo": 2,
+  "taboo_note": ""
+}

@@ -1,0 +1,14 @@
+{
+  "case_id": "C02",
+  "letter": "B",
+  "confidence": 0.50,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가 T0 대비 -7% 아래 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=15 -7.6%, n=18 -8.6%"},
+    {"n": 2, "text": "원/달러 T0 대비 +3% 초과 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 +2.7% (n=10)"},
+    {"n": 3, "text": "코스피 종가 T0 대비 +7% 초과 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 -0.7% (n=1)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "T0+40 코스피 -3.8%로 -7%~+7% 박스 안에서 끝남; (가) 수출·이익은 키로 가릴 수 없음",
+  "taboo": 2,
+  "taboo_note": ""
+}

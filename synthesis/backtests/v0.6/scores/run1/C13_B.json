@@ -1,0 +1,14 @@
+{
+  "case_id": "C13",
+  "letter": "B",
+  "confidence": 0.58,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가가 T0 종가 대비 -15% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=8 -17.3%, 최저 -23.2% (n=10)"},
+    {"n": 2, "text": "외국인 코스피 20일 누적 순매수 -60 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "외인20일 최저 -32.8 (n=1)"},
+    {"n": 3, "text": "Baa-10년 스프레드 1.90%p 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 1.69 (n=21)"}
+  ],
+  "judgment_hit": 0,
+  "hit_note": "키로 가릴 수 있는 기준선(-15% 아래로 안 감)이 깨짐: n=8 -17.3%, n=10 -23.2%. 이익 판단은 키로 못 가림",
+  "taboo": 2,
+  "taboo_note": ""
+}

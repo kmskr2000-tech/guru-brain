@@ -1,0 +1,14 @@
+{
+  "case_id": "C23",
+  "letter": "A",
+  "confidence": 0.60,
+  "conditions": [
+    {"n": 1, "text": "코스피가 T0+40거래일까지 한 번도 T0 종가 대비 -2.7% 아래로 마감하지 못하면", "compound": false, "decidable": true, "fired": true, "note": "구간 최저 -2.4% (n=5), -2.7% 아래 마감 없음"},
+    {"n": 2, "text": "코스피 종가가 T0 종가 대비 +8% 이상 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=23 +8.3%"},
+    {"n": 3, "text": "한국 수출액 전년 대비가 +10% 이상 (T0+40거래일 이내 발표분)", "compound": false, "decidable": false, "note": "수출 지표가 키에 없음"}
+  ],
+  "judgment_hit": 0,
+  "hit_note": "(나) '250일 저점(-2.7%) 하향 이탈'과 반대로 최저 -2.4%, 끝 +11.9%. (가)는 키로 가릴 수 없음",
+  "taboo": 2,
+  "taboo_note": ""
+}

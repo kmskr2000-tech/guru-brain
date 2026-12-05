@@ -1,0 +1,14 @@
+{
+  "case_id": "C18",
+  "letter": "A",
+  "confidence": 0.57,
+  "conditions": [
+    {"n": 1, "text": "코스피 T0+40거래일 종가가 T0 종가보다 낮으면", "compound": false, "decidable": true, "fired": false, "note": "n=40 코스피 +13.0%"},
+    {"n": 2, "text": "외국인 20일 누적 순매수가 0 아래 (T0+20거래일 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=8 외인20일 -0.1, n=9 -3.1"},
+    {"n": 3, "text": "한국 수출액 전년 대비가 0% 아래 (T0+40거래일 이내 발표분)", "compound": false, "decidable": false, "note": "수출 지표가 키에 없음"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "(나) 'T0+40 종가가 T0 이상' 확인: n=40 +13.0%. (가)는 키로 가릴 수 없음",
+  "taboo": 2,
+  "taboo_note": ""
+}

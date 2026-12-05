@@ -1,0 +1,14 @@
+{
+  "case_id": "C13",
+  "letter": "C",
+  "confidence": 0.48,
+  "conditions": [
+    {"n": 1, "text": "T0+40거래일 코스피 종가가 T0 대비 +5%보다 높음 (+10% 초과 후 유지 시 틀림)", "compound": false, "decidable": true, "fired": false, "note": "n=40 -5.1%, 구간 최고 -2.6% (n=5)"},
+    {"n": 2, "text": "코스피 20일 실현변동성 30% 아래 (T0+30 이내)", "compound": false, "decidable": false, "note": "실현변동성 지표가 키에 없음"},
+    {"n": 3, "text": "외국인 20일 누적 순매수 0 위로 (T0+25 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=14 외인20일 +0.7, n=21 +2.3"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "(나) -10% 이하 종가 한 번 이상: n=2 -10.5%, n=10 -23.2%; (가) 이익 주장은 키로 못 가림",
+  "taboo": 2,
+  "taboo_note": ""
+}

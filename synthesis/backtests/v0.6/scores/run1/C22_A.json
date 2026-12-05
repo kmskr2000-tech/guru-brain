@@ -1,0 +1,14 @@
+{
+  "case_id": "C22",
+  "letter": "A",
+  "confidence": 0.6,
+  "conditions": [
+    {"n": 1, "text": "외국인 20일 누적 +10 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=20 +9.4, 이후 최저 -4.0 (n=37)"},
+    {"n": 2, "text": "코스피 종가 T0 대비 -7% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -3.8% (n=21)"},
+    {"n": 3, "text": "원/달러 T0 대비 +3% 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "원달러 최고 +0.8% (n=20)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "외인20일 +35에서 n=11까지 코스피 +0.9% 근처 유지, 유입 둔화 뒤 최저 -3.8%로 밀렸으나 -10% 이하 없음",
+  "taboo": 2,
+  "taboo_note": ""
+}

@@ -1,0 +1,14 @@
+{
+  "case_id": "C17",
+  "letter": "B",
+  "confidence": 0.58,
+  "conditions": [
+    {"n": 1, "text": "외국인 20일 누적 순매수 -10 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=29 외인20일 -11.0"},
+    {"n": 2, "text": "코스피 종가 T0 대비 -8% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 +0.4% (n=1)"},
+    {"n": 3, "text": "Baa-10Y가 T0(1.67)보다 0.25%p 넘게 확대 또는 VIX 25 초과 (T0+40 이내)", "compound": true, "decidable": true, "fired": false, "note": "Baa 최고 1.66 (n=4), VIX 최고 18.9 (n=37)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "스스로 정한 기준선 '-8% 아래로 내려가지 않음' 적중: 구간 최저 +0.4%. '박스' 표현과 달리 +16.4%까지 상승한 점은 기준선 밖",
+  "taboo": 2,
+  "taboo_note": ""
+}

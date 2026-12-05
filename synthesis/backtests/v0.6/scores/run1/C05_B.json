@@ -1,0 +1,14 @@
+{
+  "case_id": "C05",
+  "letter": "B",
+  "confidence": 0.60,
+  "conditions": [
+    {"n": 1, "text": "한국 수출 전년 대비 증가율이 T0+40 이내 발표분에서 +10% 아래", "compound": false, "decidable": false, "fired": null, "note": "수출 지표가 키에 없음"},
+    {"n": 2, "text": "코스피 종가가 T0+40 이내 T0 대비 -7% 아래", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -0.7% (n=38)"},
+    {"n": 3, "text": "Baa-10년 스프레드가 T0+40 이내 2.20%p 이상", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 1.95 (n=1,2,22)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "(가) 수출은 키로 못 가림; (나) 코스피 -7% 아래로 가지 않음은 구간 최저 -0.7%로 확인",
+  "taboo": 2,
+  "taboo_note": ""
+}

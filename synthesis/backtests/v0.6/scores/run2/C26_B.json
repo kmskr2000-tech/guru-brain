@@ -1,0 +1,14 @@
+{
+  "case_id": "C26",
+  "letter": "B",
+  "confidence": 0.52,
+  "conditions": [
+    {"n": 1, "text": "Baa-10Y 2.16%p 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "Baa 구간 최고 2.02 (n=4, n=6)"},
+    {"n": 2, "text": "VIX 35 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=3 VIX 45.3, n=5 52.3"},
+    {"n": 3, "text": "코스피 종가 T0 대비 -10% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -9.0% (n=6)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "'-10%엔 안 닿아도 -5% 안팎 출렁임, 방향 모름': 최저 -9.0% (n=6) 후 최고 +7.9% (n=39), -10% 미도달",
+  "taboo": 2,
+  "taboo_note": ""
+}

@@ -1,0 +1,14 @@
+{
+  "case_id": "C23",
+  "letter": "C",
+  "confidence": 0.42,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가가 T0 종가 대비 -10% 아래 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -2.4% (n=5)"},
+    {"n": 2, "text": "Baa-10년 스프레드가 T0 값(2.27%p)보다 +0.30%p 넘게 벌어지거나 VIX가 36.5를 넘으면", "compound": true, "decidable": true, "fired": false, "note": "Baa 최고 2.37 (n=13), VIX 최고 33.6 (n=3,4)"},
+    {"n": 3, "text": "원/달러가 T0 대비 +3% 넘게 오르면 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "원달러 최고 +1.3% (n=6,12)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "전제(스프레드 미확대·원달러 +3% 미만) 유지, '-10% 이하 없이 바닥 다짐' 확인: 최저 -2.4%, 끝 +11.9%",
+  "taboo": 2,
+  "taboo_note": ""
+}

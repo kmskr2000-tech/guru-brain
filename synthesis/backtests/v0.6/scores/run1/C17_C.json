@@ -1,0 +1,14 @@
+{
+  "case_id": "C17",
+  "letter": "C",
+  "confidence": 0.55,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가 T0 대비 -8% 이하 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 +0.4% (n=1)"},
+    {"n": 2, "text": "외국인 20일 누적 순매수 -5 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=28 외인20일 -7.4"},
+    {"n": 3, "text": "미국 국채 10년 5.00% 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=24 미10년 5.11"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "확인 문장 '-8% 아래로 마감하지 않는다' 적중: 구간 최저 +0.4%. 수출 감속 판단은 키로 가릴 수 없음",
+  "taboo": 2,
+  "taboo_note": ""
+}

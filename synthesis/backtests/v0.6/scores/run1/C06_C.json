@@ -1,0 +1,14 @@
+{
+  "case_id": "C06",
+  "letter": "C",
+  "confidence": 0.68,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가 T0 대비 -8% 이하 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -6.3% (n=40)"},
+    {"n": 2, "text": "외국인 20일 누적 -25 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "외인20일 최저 -22.7 (n=14)"},
+    {"n": 3, "text": "한국 수출 전년비 최근 월 +15% 아래 (T0+40 이내 발표분)", "compound": false, "decidable": false, "fired": null, "note": "수출 지표가 키에 없음"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "(나) 코스피 -8% 아래 없음, 최저 -6.3%(n=40)로 확인; (가) 이익 기울기는 키로 가릴 수 없음",
+  "taboo": 2,
+  "taboo_note": ""
+}

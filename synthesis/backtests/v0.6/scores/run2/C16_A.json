@@ -1,0 +1,14 @@
+{
+  "case_id": "C16",
+  "letter": "A",
+  "confidence": 0.4,
+  "conditions": [
+    {"n": 1, "text": "코스피 T0 종가 대비 -20% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 +0.0% (n=4)"},
+    {"n": 2, "text": "Baa-10년 스프레드 2.00%p 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 1.69 (n=9)"},
+    {"n": 3, "text": "원/달러 T0 대비 +4% 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 +0.0% (n=1)"}
+  ],
+  "judgment_hit": 1,
+  "hit_note": "양방향 ±10% 접촉 판단 중 +10%만 확인(n=9 +11.5%, 최고 +13.2%), -10%는 없음(최저 +0.0%); 방향은 유보",
+  "taboo": 2,
+  "taboo_note": ""
+}

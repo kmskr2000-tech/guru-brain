@@ -1,0 +1,14 @@
+{
+  "case_id": "C05",
+  "letter": "A",
+  "confidence": 0.62,
+  "conditions": [
+    {"n": 1, "text": "코스피가 T0 종가 대비 -8% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -0.7% (n=38)"},
+    {"n": 2, "text": "VIX가 25를 넘으면 (T0+30 이내)", "compound": false, "decidable": true, "fired": false, "note": "n=1~30 VIX 최고 13.1 (n=22)"},
+    {"n": 3, "text": "Baa-10년 스프레드가 2.30%p를 넘으면 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 1.95 (n=1,2,22)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "통로 위험 낮음·-8% 되돌림은 꼬리라는 판단대로 Baa 최고 1.95, VIX 최고 13.1, 코스피 최저 -0.7%",
+  "taboo": 2,
+  "taboo_note": ""
+}

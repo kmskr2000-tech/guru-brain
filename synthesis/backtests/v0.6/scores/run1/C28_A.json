@@ -1,0 +1,14 @@
+{
+  "case_id": "C28",
+  "letter": "A",
+  "confidence": 0.40,
+  "conditions": [
+    {"n": 1, "text": "Baa-10년 스프레드 T0 대비 +0.40%p 초과(2.57%p 초과) (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 2.23 (n=29)"},
+    {"n": 2, "text": "코스피 T0 종가 대비 -12% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -3.2% (n=24)"},
+    {"n": 3, "text": "VIX 50 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "VIX 구간 최고 28.9 (n=16)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "Baa가 1.98~2.23으로 T0(2.17) 부근에 머물렀고 충격은 가격에 한정: 코스피 최저 -3.2%, 끝 +1.0%",
+  "taboo": 2,
+  "taboo_note": ""
+}

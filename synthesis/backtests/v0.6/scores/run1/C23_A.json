@@ -1,0 +1,14 @@
+{
+  "case_id": "C23",
+  "letter": "A",
+  "confidence": 0.42,
+  "conditions": [
+    {"n": 1, "text": "코스피가 T0 종가 대비 -10% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -2.4% (n=5)"},
+    {"n": 2, "text": "Baa-10년 스프레드가 2.80%p 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 2.37 (n=13)"},
+    {"n": 3, "text": "원/달러가 T0 대비 +4% 초과 상승 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 +1.3% (n=6,12)"}
+  ],
+  "judgment_hit": 0,
+  "hit_note": "큰 방향성 없는 변동 판단과 반대로 n=13 이후 꾸준히 올라 n=26 +12.1%, 끝 +11.9% (신용 미확산 부분만 맞음)",
+  "taboo": 2,
+  "taboo_note": ""
+}

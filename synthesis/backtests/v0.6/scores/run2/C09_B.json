@@ -1,0 +1,14 @@
+{
+  "case_id": "C09",
+  "letter": "B",
+  "confidence": 0.72,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가 T0 대비 -8% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -6.7% (n=40)"},
+    {"n": 2, "text": "외국인 20일 누적 순매수 -10 아래 (T0+25 이내)", "compound": false, "decidable": true, "fired": false, "note": "n=1~25 외인20일 최저 +6.1 (n=1), n=25 +8.4; -10 하회는 n=39로 기한 밖"},
+    {"n": 3, "text": "미국 Baa-10년 스프레드 2.50%p 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 2.33 (n=40)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "(나) -8% 아래 종가 없음 확인(최저 -6.7%, n=40); (가) 월 수출은 키에 없어 판정 불가",
+  "taboo": 2,
+  "taboo_note": ""
+}

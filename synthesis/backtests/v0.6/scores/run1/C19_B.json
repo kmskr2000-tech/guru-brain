@@ -1,0 +1,14 @@
+{
+  "case_id": "C19",
+  "letter": "B",
+  "confidence": 0.6,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가 T0 대비 -9% 이하 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 +0.5% (n=1)"},
+    {"n": 2, "text": "Baa-10Y 스프레드 3.28%p 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 2.95 (n=1)"},
+    {"n": 3, "text": "VIX 35 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 18.8 (n=1)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "확인 문장 '-9% 아래로 마감하지 않는다' 적중: 구간 최저 +0.5%, 끝 +6.4%",
+  "taboo": 2,
+  "taboo_note": ""
+}

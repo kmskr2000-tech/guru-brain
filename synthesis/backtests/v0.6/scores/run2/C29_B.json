@@ -1,0 +1,14 @@
+{
+  "case_id": "C29",
+  "letter": "B",
+  "confidence": 0.52,
+  "conditions": [
+    {"n": 1, "text": "Baa-10년 스프레드가 T0+30거래일 이내 3.40%p 아래", "compound": false, "decidable": true, "fired": false, "note": "n=1~30 최저 4.31 (n=1)"},
+    {"n": 2, "text": "VIX가 T0+25거래일 이내 25 아래", "compound": false, "decidable": true, "fired": false, "note": "n=1~25 최저 45.3 (n=1)"},
+    {"n": 3, "text": "코스피 종가가 T0+20거래일 이내 T0 대비 +10% 이상", "compound": false, "decidable": true, "fired": false, "note": "n=1~20 최고 -1.4% (n=1)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "-10% 이하인 날 있음: n=4 -10.6%, 구간 최저 -34.8% (n=16)",
+  "taboo": 2,
+  "taboo_note": ""
+}

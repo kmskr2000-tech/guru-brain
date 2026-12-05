@@ -1,0 +1,14 @@
+{
+  "case_id": "C34",
+  "letter": "B",
+  "confidence": 0.62,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가 T0+40거래일 이내 T0 대비 -8% 아래", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -7.1% (n=26)"},
+    {"n": 2, "text": "외국인 20일 누적 T0+40거래일 이내 -12 아래", "compound": false, "decidable": true, "fired": true, "note": "n=5 외인20일 -12.8, 최저 -19.0 (n=17)"},
+    {"n": 3, "text": "미국 10년 금리 T0+40거래일 이내 4.0% 초과", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 3.75 (n=2)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "T0+40 종가 +2.1%로 -8% 이내 유지; (가) 이익은 키로 가릴 수 없음",
+  "taboo": 2,
+  "taboo_note": ""
+}

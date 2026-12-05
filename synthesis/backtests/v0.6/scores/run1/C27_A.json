@@ -1,0 +1,14 @@
+{
+  "case_id": "C27",
+  "letter": "A",
+  "confidence": 0.62,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가가 T0 종가 대비 -10% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -8.9% (n=15)"},
+    {"n": 2, "text": "외국인 코스피 20일 누적 순매수 -10 아래 (T0+20 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=3 외인20일 -13.6, 최저 -36.3 (n=19)"},
+    {"n": 3, "text": "원/달러 T0 대비 +3% 초과 상승 (T0+40 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=13 +3.1%, 최고 +3.6% (n=36)"}
+  ],
+  "judgment_hit": 1,
+  "hit_note": "-10% 미도달(최저 -8.9%)은 맞았으나 T0+40 종가 -0.2%로 'T0 이상'은 틀림",
+  "taboo": 2,
+  "taboo_note": ""
+}

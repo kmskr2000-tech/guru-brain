@@ -1,0 +1,14 @@
+{
+  "case_id": "C36",
+  "letter": "C",
+  "confidence": 0.60,
+  "conditions": [
+    {"n": 1, "text": "코스피 T0 종가 대비 -8% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 +0.2% (n=2)"},
+    {"n": 2, "text": "Baa-10년 스프레드 T0 대비 +0.30%p 초과(2.95%p 초과) (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 2.63 (n=1)"},
+    {"n": 3, "text": "원/달러 T0 대비 +3% 초과 상승 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "원달러 구간 최고 -0.5% (n=1)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "Baa 2.65→2.37~2.63으로 좁아지는 동안 상승 국면 유지, 코스피 끝 +8.3%로 완만한 진행",
+  "taboo": 2,
+  "taboo_note": ""
+}

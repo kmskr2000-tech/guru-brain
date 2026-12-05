@@ -1,0 +1,13 @@
+{
+  "case_id": "C24",
+  "letter": "A",
+  "confidence": 0.57,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가가 T0+40 동안 한 번도 T0 대비 -5% 아래로 내려가지 않음", "compound": false, "decidable": true, "fired": false, "note": "n=15 -7.3%로 -5% 하회 발생, 구간 최저 -32.4% (n=27)"},
+    {"n": 2, "text": "Baa-10Y 3.36%p 아래 (T0+20 이내)", "compound": false, "decidable": true, "fired": false, "note": "n=1~20 Baa 최저 3.77 (n=3)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "(가) 이익은 키로 못 가림. (나) 'T0+40 이내 -5% 아래 날 있음': n=15 -7.3%, n=27 -32.4%로 확인",
+  "taboo": 2,
+  "taboo_note": ""
+}

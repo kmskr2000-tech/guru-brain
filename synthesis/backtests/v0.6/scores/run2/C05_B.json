@@ -1,0 +1,14 @@
+{
+  "case_id": "C05",
+  "letter": "B",
+  "confidence": 0.62,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가가 T0 종가 대비 -8% 아래 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -0.7% (n=38)"},
+    {"n": 2, "text": "Baa-10년 스프레드가 T0 값(1.97%p) 대비 +0.30%p 넘게 벌어지거나 VIX가 22.5를 넘으면", "compound": true, "decidable": true, "fired": false, "note": "Baa 최고 1.95(T0 대비 -0.02), VIX 최고 13.1 (n=22)"},
+    {"n": 3, "text": "외국인 20일 누적 순매수가 -10 아래 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "외인20일 최저 -7.9 (n=40)"}
+  ],
+  "judgment_hit": 1,
+  "hit_note": "-10% 미도달·스프레드 미확대는 맞았으나 '상승 추세 유지'는 n=12 +3.1% 뒤 n=40 -0.3%로 되돌아 회색",
+  "taboo": 2,
+  "taboo_note": ""
+}

@@ -1,0 +1,14 @@
+{
+  "case_id": "C14",
+  "letter": "A",
+  "confidence": 0.55,
+  "conditions": [
+    {"n": 1, "text": "미국 Baa-10년 스프레드 3.00%p 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 3.24 (n=26, n=28, n=40)"},
+    {"n": 2, "text": "VIX 40 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=18 VIX 37.8"},
+    {"n": 3, "text": "코스피 종가 T0 대비 ±10% 안에서만 움직이고 T0+40 종가 ±5% 안", "compound": false, "decidable": true, "fired": false, "note": "n=3 +10.5%로 ±10% 이탈, n=40 +36.5%"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "(나) ±10% 넘는 큰 변동 구간 확인: n=3 +10.5%, 구간 최고 +36.5% (n=40); (가) 이익은 키에 없음",
+  "taboo": 2,
+  "taboo_note": ""
+}

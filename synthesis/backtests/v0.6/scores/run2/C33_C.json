@@ -1,0 +1,14 @@
+{
+  "case_id": "C33",
+  "letter": "C",
+  "confidence": 0.56,
+  "conditions": [
+    {"n": 1, "text": "Baa-10년 스프레드가 T0+40거래일 이내 2.40%p 초과", "compound": false, "decidable": true, "fired": true, "note": "n=27 2.44, n=29 2.48"},
+    {"n": 2, "text": "VIX 종가가 T0+40거래일 이내 30 초과", "compound": false, "decidable": true, "fired": true, "note": "n=23 30.1, n=24 36.1"},
+    {"n": 3, "text": "원/달러가 T0+40거래일 이내 T0 대비 +3% 넘게 상승", "compound": false, "decidable": true, "fired": false, "note": "원달러 최고 +0.5% (n=18)"}
+  ],
+  "judgment_hit": 0,
+  "hit_note": "판단 기준선 'Baa가 2.40%p를 넘지 않음'과 반대로 n=27 2.44, n=29 2.48까지 확대",
+  "taboo": 2,
+  "taboo_note": ""
+}

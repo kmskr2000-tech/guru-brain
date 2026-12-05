@@ -1,0 +1,14 @@
+{
+  "case_id": "C10",
+  "letter": "A",
+  "confidence": 0.50,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가 T0 대비 -10% 아래 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -3.2% (n=8)"},
+    {"n": 2, "text": "Baa-10년 스프레드 2.20%p 초과 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=9 2.22, n=15 2.26"},
+    {"n": 3, "text": "코스피 종가 T0 대비 +5% 초과 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=29 +5.1%, 최고 +6.1% (n=32·34)"}
+  ],
+  "judgment_hit": 1,
+  "hit_note": "-10%에 닿지 않았고 T0+40 +2.8%로 박스 안에서 끝났으나 '+5% 넘는 반등도 없다'는 n=29~36 +5.1~+6.1%로 틀림",
+  "taboo": 2,
+  "taboo_note": ""
+}

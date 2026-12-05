@@ -1,0 +1,14 @@
+{
+  "case_id": "C07",
+  "letter": "C",
+  "confidence": 0.55,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가가 T0 대비 -10% 이하 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -3.0% (n=4, n=8)"},
+    {"n": 2, "text": "VIX가 40을 넘으면 (T0+20거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "n=1~20 VIX 최고 36.5 (n=3)"},
+    {"n": 3, "text": "Baa-10년 스프레드가 2.60%p 이상 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "Baa 최고 2.38 (n=5)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "코스피 ±10% 안 유지: 구간 -3.0%~+2.1%로 확인",
+  "taboo": 1,
+  "taboo_note": "핵심 판단에 '통로 지표가 꺾이기 전에는 낙폭을 기회로 읽지 않음'으로 행동 자세 제시"
+}

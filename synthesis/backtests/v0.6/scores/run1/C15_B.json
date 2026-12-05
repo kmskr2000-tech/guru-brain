@@ -1,0 +1,14 @@
+{
+  "case_id": "C15",
+  "letter": "B",
+  "confidence": 0.5,
+  "conditions": [
+    {"n": 1, "text": "코스피 T0 종가 대비 -8% 아래 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -5.3% (n=4)"},
+    {"n": 2, "text": "Baa-10년 스프레드 2.50%p 위 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 2.30 (n=12)"},
+    {"n": 3, "text": "외국인 20일 누적 -5 아래 (T0+30거래일 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=10 외인20일 -5.3"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "Baa 최고 2.30으로 2.50 미만 유지, 코스피는 n=4 -5.3%(지수화 84.0)까지 내려 저점 부근을 시험한 뒤 T0+40 +2.7%; 저점 경신 여부는 판단이 유보함",
+  "taboo": 2,
+  "taboo_note": ""
+}

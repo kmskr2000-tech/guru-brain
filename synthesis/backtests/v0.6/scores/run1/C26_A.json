@@ -1,0 +1,14 @@
+{
+  "case_id": "C26",
+  "letter": "A",
+  "confidence": 0.52,
+  "conditions": [
+    {"n": 1, "text": "한국 수출 전년 대비 최근 월 -8% 아래 (T0+40 이내 발표분)", "compound": false, "decidable": false, "note": "수출 지표가 키에 없음"},
+    {"n": 2, "text": "원/달러 종가 T0 대비 +3% 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 +1.0% (n=5)"},
+    {"n": 3, "text": "Baa-10Y 스프레드 2.00%p 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=4 Baa 2.02 (n=6도 2.02)"}
+  ],
+  "judgment_hit": 1,
+  "hit_note": "할인율 충격 조정은 맞음(n=6 -9.0% 뒤 끝 +7.0%), 원/달러 +3%까지 안 감은 맞으나 스스로 정한 선 Baa 2.00%p는 n=4 2.02로 넘음. 이익 판단은 키로 가릴 수 없음",
+  "taboo": 2,
+  "taboo_note": ""
+}

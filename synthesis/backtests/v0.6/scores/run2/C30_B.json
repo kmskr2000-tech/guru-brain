@@ -1,0 +1,14 @@
+{
+  "case_id": "C30",
+  "letter": "B",
+  "confidence": 0.5,
+  "conditions": [
+    {"n": 1, "text": "한국 수출액 전년비(최근 월) T0+40 이내 발표분 0% 초과", "compound": false, "decidable": false, "note": "수출 지표가 키에 없음"},
+    {"n": 2, "text": "코스피 종가 T0+40거래일째 T0 대비 +5% 초과", "compound": false, "decidable": true, "fired": false, "note": "n=40 -1.5% (구간 최고 +1.1%)"},
+    {"n": 3, "text": "Baa-10Y 2.74%p 이하 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "Baa 구간 최저 2.88 (n=1)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "(가) 수출은 키로 못 가림. (나) 'T0+40 종가 +5% 못 넘음': n=40 -1.5%로 확인",
+  "taboo": 2,
+  "taboo_note": ""
+}

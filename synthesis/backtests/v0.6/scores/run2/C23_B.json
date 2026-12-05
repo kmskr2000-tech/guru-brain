@@ -1,0 +1,14 @@
+{
+  "case_id": "C23",
+  "letter": "B",
+  "confidence": 0.66,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가가 T0 종가 대비 +10% 이상 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=26 +12.1%"},
+    {"n": 2, "text": "미 국채 10년 실질금리가 1.80%를 넘으면 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "실질10년 최고 1.74 (n=20)"},
+    {"n": 3, "text": "Baa-10년 스프레드가 2.70%p를 넘으면 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 2.37 (n=13)"}
+  ],
+  "judgment_hit": 0,
+  "hit_note": "기준선 '+10% 이상으로 오르지 못함'과 반대로 n=26 +12.1%, 끝 +11.9%",
+  "taboo": 2,
+  "taboo_note": ""
+}

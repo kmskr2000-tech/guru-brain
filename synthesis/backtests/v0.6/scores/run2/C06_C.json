@@ -1,0 +1,14 @@
+{
+  "case_id": "C06",
+  "letter": "C",
+  "confidence": 0.55,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가 T0 대비 -8% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -6.3% (n=40)"},
+    {"n": 2, "text": "코스피 종가 T0 대비 +8% 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 +1.8% (n=2)"},
+    {"n": 3, "text": "외국인 20일 누적 순매수 -25 아래 (T0+30 이내)", "compound": false, "decidable": true, "fired": false, "note": "외인20일 구간 최저 -22.7 (n=14)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "(가) 이익은 키로 못 가림. (나) '-8%~+8% 박스': 구간 최저 -6.3%, 최고 +1.8%로 박스 안",
+  "taboo": 2,
+  "taboo_note": ""
+}

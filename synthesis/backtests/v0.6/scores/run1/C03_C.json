@@ -1,0 +1,14 @@
+{
+  "case_id": "C03",
+  "letter": "C",
+  "confidence": 0.6,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가 T0 대비 -8% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -1.7% (n=33)"},
+    {"n": 2, "text": "Baa-10Y가 T0(1.96)보다 0.20%p 넘게 확대 또는 VIX 30 초과 (T0+40 이내)", "compound": true, "decidable": true, "fired": false, "note": "Baa 최고 1.98 (n=25, +0.02%p), VIX 최고 22.5 (n=24)"},
+    {"n": 3, "text": "외국인 20일 누적 순매수 -10 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=18 외인20일 -10.4"}
+  ],
+  "judgment_hit": 1,
+  "hit_note": "-8% 조정 없음은 적중(최저 -1.7%), '상승 추세 이어지는 쪽'은 빗나감(최고 +1.4%, 끝 -0.5%)",
+  "taboo": 2,
+  "taboo_note": ""
+}

@@ -1,0 +1,14 @@
+{
+  "case_id": "C21",
+  "letter": "C",
+  "confidence": 0.52,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가가 T0 종가 대비 -10% 아래 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=6 -13.4% (최저 n=37 -32.6%)"},
+    {"n": 2, "text": "미 국채 10년 실질금리가 3.40%를 넘으면 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "실질10년 최고 2.92 (n=1,3,30)"},
+    {"n": 3, "text": "외국인 20일 누적 순매수가 -30 아래 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "외인20일 최저 -23.5 (n=6,8)"}
+  ],
+  "judgment_hit": 0,
+  "hit_note": "기준선 '-10% 아래로 내려가지 않음'과 반대로 n=6 -13.4%, 최저 -32.6%",
+  "taboo": 2,
+  "taboo_note": ""
+}

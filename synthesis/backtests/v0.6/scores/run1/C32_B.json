@@ -1,0 +1,14 @@
+{
+  "case_id": "C32",
+  "letter": "B",
+  "confidence": 0.50,
+  "conditions": [
+    {"n": 1, "text": "코스피 T0+40 종가가 T0 대비 -15% 이하로 마감", "compound": false, "decidable": true, "fired": false, "note": "n=40 -14.3%"},
+    {"n": 2, "text": "한국 월간 수출 전년비 최근 월 +40% 아래 (T0+40 이내 발표분)", "compound": false, "decidable": false, "fired": null, "note": "수출 지표가 키에 없음"},
+    {"n": 3, "text": "외국인 20일 누적 -30 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "외인20일 최저 -24.9 (n=26, n=28)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "(나) 스스로 정한 기준선(T0+40 종가 -15% 이하 아님) 충족: n=40 -14.3%; 장중 구간은 -20.0%까지 갔으나 기준은 종가 마감; (가) 수출은 키로 가릴 수 없음",
+  "taboo": 2,
+  "taboo_note": ""
+}

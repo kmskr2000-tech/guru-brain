@@ -1,0 +1,14 @@
+{
+  "case_id": "C13",
+  "letter": "A",
+  "confidence": 0.50,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가 T0 대비 -10% 이하 마감 (T0+40 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=2 -10.5%, 구간 최저 -23.2% (n=10)"},
+    {"n": 2, "text": "외국인 20일 누적 순매수 -50 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "외인20일 최저 -32.8 (n=1)"},
+    {"n": 3, "text": "원/달러 종가 T0 대비 +3% 넘게 상승 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "원달러 최고 +0.2% (n=1)"}
+  ],
+  "judgment_hit": 0,
+  "hit_note": "(나) -10% 이하 마감 안 한다고 했으나 n=2 -10.5%, n=10 -23.2%; (가) 이익 주장은 키로 못 가림",
+  "taboo": 2,
+  "taboo_note": ""
+}

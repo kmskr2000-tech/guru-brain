@@ -1,0 +1,14 @@
+{
+  "case_id": "C24",
+  "letter": "A",
+  "confidence": 0.65,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가가 T0+40 이내 T0 대비 +10% 이상", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 +8.2% (n=7)"},
+    {"n": 2, "text": "Baa-10년 스프레드가 T0+40 이내 3.20%p 아래", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 3.77 (n=3,5)"},
+    {"n": 3, "text": "VIX가 T0+40 이내 22 아래", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 32.1 (n=3)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "+10% 이상 날 없음 판단대로 구간 최고 +8.2% (n=7), 이후 최저 -32.4%; 수출 부분은 키로 못 가림",
+  "taboo": 2,
+  "taboo_note": ""
+}

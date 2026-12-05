@@ -1,0 +1,14 @@
+{
+  "case_id": "C19",
+  "letter": "A",
+  "confidence": 0.45,
+  "conditions": [
+    {"n": 1, "text": "미국 Baa-10년 스프레드가 3.30%p 초과 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 2.95 (n=1)"},
+    {"n": 2, "text": "코스피 종가가 T0 대비 -10% 아래 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 +0.5% (n=1)"},
+    {"n": 3, "text": "원/달러가 T0 대비 +3% 초과 상승 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 -1.3% (n=1)"}
+  ],
+  "judgment_hit": 1,
+  "hit_note": "변동성이 신용 확대로 번지지 않은 점은 맞으나(Baa 최고 2.95, VIX 18.8 이하), 코스피는 조정에 머물지 않고 +6.7%까지 반등(지수화 99.7, 이전 고점 아래)해 회색",
+  "taboo": 2,
+  "taboo_note": ""
+}

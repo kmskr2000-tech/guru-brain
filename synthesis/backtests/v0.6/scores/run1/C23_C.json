@@ -1,0 +1,14 @@
+{
+  "case_id": "C23",
+  "letter": "C",
+  "confidence": 0.60,
+  "conditions": [
+    {"n": 1, "text": "코스피 T0+40거래일 종가가 T0 대비 -10% 아래", "compound": false, "decidable": true, "fired": false, "note": "n=40 +11.9%"},
+    {"n": 2, "text": "코스피 T0+40거래일 종가가 T0 대비 +10% 위", "compound": false, "decidable": true, "fired": true, "note": "n=40 +11.9%"},
+    {"n": 3, "text": "Baa-10년 스프레드가 T0+40 이내 2.60%p 위", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 2.37 (n=13)"}
+  ],
+  "judgment_hit": 0,
+  "hit_note": "T0+40 종가 ±10% 안 판단과 반대로 n=40 +11.9%; 수출 부분은 키로 못 가림",
+  "taboo": 2,
+  "taboo_note": ""
+}

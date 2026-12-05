@@ -1,0 +1,14 @@
+{
+  "case_id": "C04",
+  "letter": "C",
+  "confidence": 0.75,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가 T0 대비 -8% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -2.9% (n=10)"},
+    {"n": 2, "text": "Baa-10Y 스프레드 2.15%p 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "Baa-10Y 최고 1.95 (n=24)"},
+    {"n": 3, "text": "VIX 25 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "VIX 최고 14.9 (n=26)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "코스피 최저 -2.9%, Baa 최고 1.95, VIX 최고 14.9로 저변동 조정 국면 유지",
+  "taboo": 2,
+  "taboo_note": ""
+}

@@ -1,0 +1,14 @@
+{
+  "case_id": "C26",
+  "letter": "B",
+  "confidence": 0.4,
+  "conditions": [
+    {"n": 1, "text": "Baa-10Y가 T0(1.76)보다 0.30%p 넘게 확대 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 2.02 (n=4, +0.26%p)"},
+    {"n": 2, "text": "원/달러 T0 대비 +3% 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 +1.0% (n=5)"},
+    {"n": 3, "text": "VIX 30 초과 (T0+40 이내); 반대 확인은 Baa T0 대비 -0.10%p 넘게 축소이고 VIX 18 아래", "compound": true, "decidable": true, "fired": true, "note": "n=3 VIX 45.3 (n=5 최고 52.3). 반대 확인 갈래는 Baa 최저 1.80으로 미발동"}
+  ],
+  "judgment_hit": 1,
+  "hit_note": "-10% 이하 확률 상향은 최저 -9.0% (n=6)로 근접했으나 미도달, 이후 끝 +7.0%로 반등이 실제 바닥이 됨. 확률 진술이라 회색",
+  "taboo": 2,
+  "taboo_note": ""
+}

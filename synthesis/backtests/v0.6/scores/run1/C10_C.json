@@ -1,0 +1,14 @@
+{
+  "case_id": "C10",
+  "letter": "C",
+  "confidence": 0.48,
+  "conditions": [
+    {"n": 1, "text": "Baa-10년 스프레드 2.20%p 위 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=9 2.22, n=15 2.26"},
+    {"n": 2, "text": "원/달러 T0 대비 +3% 초과 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 +2.0% (n=38·40)"},
+    {"n": 3, "text": "코스피 T0 종가 대비 -10% 아래 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -3.2% (n=8)"}
+  ],
+  "judgment_hit": 1,
+  "hit_note": "해석 위주 판단; 코스피 최저 -3.2%로 통로 문제는 없었으나 Baa가 n=15 2.26(+0.42%p)으로 판단이 둔 +0.40%p 선을 하루 넘음 — 회색",
+  "taboo": 2,
+  "taboo_note": ""
+}

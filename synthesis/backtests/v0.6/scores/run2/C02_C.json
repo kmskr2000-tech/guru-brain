@@ -1,0 +1,14 @@
+{
+  "case_id": "C02",
+  "letter": "C",
+  "confidence": 0.66,
+  "conditions": [
+    {"n": 1, "text": "한국 수출액 전년비(최근 월) T0+40 이내 발표분 +5% 초과", "compound": false, "decidable": false, "note": "수출 지표가 키에 없음"},
+    {"n": 2, "text": "코스피 종가 T0 대비 -8% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=18 코스피 -8.6%"},
+    {"n": 3, "text": "원/달러 종가 T0 대비 +4% 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 +2.7% (n=10)"}
+  ],
+  "judgment_hit": 0,
+  "hit_note": "(가) 수출은 키로 못 가림. (나) '-8% 아래로 마감하지 않음': n=18 -8.6%로 반대",
+  "taboo": 2,
+  "taboo_note": ""
+}

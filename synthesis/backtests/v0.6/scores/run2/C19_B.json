@@ -1,0 +1,14 @@
+{
+  "case_id": "C19",
+  "letter": "B",
+  "confidence": 0.52,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가가 T0 대비 -10% 이하로 T0+40거래일 이내 한 번이라도", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 +0.5% (n=1)"},
+    {"n": 2, "text": "미국 Baa-10년 스프레드가 3.40%p 초과 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 2.95 (n=1)"},
+    {"n": 3, "text": "VIX가 35 초과 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 18.8 (n=1)"}
+  ],
+  "judgment_hit": 1,
+  "hit_note": "-10% 이탈 없음은 맞음(최저 +0.5%), 그러나 '반등도 제한된 변동성 박스'와 달리 +6.7%까지 오르고 VIX 11~13대로 하락",
+  "taboo": 2,
+  "taboo_note": ""
+}

@@ -1,0 +1,14 @@
+{
+  "case_id": "C28",
+  "letter": "C",
+  "confidence": 0.52,
+  "conditions": [
+    {"n": 1, "text": "Baa-10년 스프레드 2.57%p 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 2.23 (n=29)"},
+    {"n": 2, "text": "코스피 종가가 T0 종가 대비 -10% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -3.2% (n=24)"},
+    {"n": 3, "text": "외국인 코스피 20일 누적 순매수 -40 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "외인20일 최저 -19.1 (n=4)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "Baa 2.57 미돌파(최고 2.23), 신용 전이 없는 초기 충격으로 끝남. 이익 판단은 키로 못 가림",
+  "taboo": 2,
+  "taboo_note": ""
+}

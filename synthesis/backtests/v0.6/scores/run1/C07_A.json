@@ -1,0 +1,14 @@
+{
+  "case_id": "C07",
+  "letter": "A",
+  "confidence": 0.60,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가 T0 대비 +8% 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 +2.1% (n=23)"},
+    {"n": 2, "text": "Baa-10년 스프레드 2.00%p 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=16 1.96, 이후 최저 1.77 (n=23)"},
+    {"n": 3, "text": "VIX 22 아래 (T0+25 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=15 21.7, n=18 18.9"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "(나) 코스피 +8% 넘지 못함, 최고 +2.1%(n=23); (가) 수출은 키로 가릴 수 없음",
+  "taboo": 2,
+  "taboo_note": ""
+}

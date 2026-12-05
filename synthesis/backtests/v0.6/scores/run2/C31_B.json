@@ -1,0 +1,14 @@
+{
+  "case_id": "C31",
+  "letter": "B",
+  "confidence": 0.58,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가가 T0 대비 -8% 이하로 T0+40거래일 이내 한 번이라도", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -4.7% (n=26)"},
+    {"n": 2, "text": "외국인 20일 누적 순매수가 -10 아래 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=31 외인20일 -11.5"},
+    {"n": 3, "text": "미국 Baa-10년 스프레드가 3.00%p 초과 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 2.67 (n=22)"}
+  ],
+  "judgment_hit": 1,
+  "hit_note": "-8% 아래로 가지 않음은 맞음(최저 -4.7%), 그러나 '고점 부근 유지'와 달리 n=21 이후 -2.5%~-4.7%대로 밀려 끝 -3.7%",
+  "taboo": 2,
+  "taboo_note": ""
+}

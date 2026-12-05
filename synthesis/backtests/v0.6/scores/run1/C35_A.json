@@ -1,0 +1,14 @@
+{
+  "case_id": "C35",
+  "letter": "A",
+  "confidence": 0.58,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가 T0 대비 -8% 아래, T0+40거래일 이내", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -2.0% (n=2)"},
+    {"n": 2, "text": "외국인 20일 누적 0 아래, T0+40거래일 이내", "compound": false, "decidable": true, "fired": true, "note": "외인20일 n=32 -0.2, 끝 -5.5"},
+    {"n": 3, "text": "원/달러 종가 T0 대비 +3% 넘게 상승, T0+40거래일 이내", "compound": false, "decidable": true, "fired": false, "note": "원달러% 최고 +0.5 (n=2)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "(나) -8% 아래로 가지 않는다: 구간 최저 -2.0%. (가) 수출·이익은 키로 가릴 수 없음",
+  "taboo": 2,
+  "taboo_note": ""
+}

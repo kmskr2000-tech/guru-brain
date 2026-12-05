@@ -1,0 +1,14 @@
+{
+  "case_id": "C03",
+  "letter": "C",
+  "confidence": 0.55,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가가 T0 대비 -8% 이하로 T0+40거래일 이내 한 번이라도", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -1.7% (n=33)"},
+    {"n": 2, "text": "외국인 20일 누적 순매수가 -25 아래 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -13.1 (n=34)"},
+    {"n": 3, "text": "VIX가 25 초과 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 22.5 (n=24)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "-8% 아래로 가지 않고 박스 유지: 구간 -1.7%~+1.4%",
+  "taboo": 2,
+  "taboo_note": ""
+}

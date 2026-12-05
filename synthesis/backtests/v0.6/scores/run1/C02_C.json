@@ -1,0 +1,14 @@
+{
+  "case_id": "C02",
+  "letter": "C",
+  "confidence": 0.60,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가 T0+40거래일 이내 T0 대비 -8% 아래", "compound": false, "decidable": true, "fired": true, "note": "n=18 -8.6%"},
+    {"n": 2, "text": "외국인 20일 누적 T0+40거래일 이내 -5 아래", "compound": false, "decidable": true, "fired": true, "note": "n=9 외인20일 -6.0 (최저 -16.7, n=23)"},
+    {"n": 3, "text": "원/달러 종가 T0+40거래일 이내 T0 대비 +3% 초과", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 +2.7% (n=10)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "T0+40 종가 -3.8%로 -8%~+10% 범위 안; (가) 이익 방향은 키로 가릴 수 없음",
+  "taboo": 2,
+  "taboo_note": ""
+}

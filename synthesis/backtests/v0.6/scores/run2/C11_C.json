@@ -1,0 +1,14 @@
+{
+  "case_id": "C11",
+  "letter": "C",
+  "confidence": 0.45,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가가 T0 종가 대비 -10% 아래 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -3.9% (n=16)"},
+    {"n": 2, "text": "Baa-10년 스프레드가 T0 값(4.29%p)보다 +0.30%p 넘게 벌어지거나 VIX가 40을 넘으면", "compound": true, "decidable": true, "fired": false, "note": "Baa 최고 4.14 (n=1), VIX 최고 32.7 (n=11)"},
+    {"n": 3, "text": "외국인 20일 누적 순매수가 0 아래 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "외인20일 최저 +4.5 (n=30)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "결론 '-10% 이하로 내려가지 않음' 확인: 구간 최저 -3.9%. 전제 중 VIX는 n=2 31.0 등으로 T0 수준을 넘었으나 결론은 맞음",
+  "taboo": 2,
+  "taboo_note": ""
+}

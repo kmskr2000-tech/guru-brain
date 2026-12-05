@@ -1,0 +1,14 @@
+{
+  "case_id": "C09",
+  "letter": "B",
+  "confidence": 0.65,
+  "conditions": [
+    {"n": 1, "text": "Baa-10년 스프레드가 T0 수준 2.26%p보다 0.30%p 넘게 확대, T0+40거래일 이내", "compound": false, "decidable": true, "fired": false, "note": "Baa-10Y 최고 2.33 (n=40), 변화 +0.07%p"},
+    {"n": 2, "text": "외국인 20일 누적 순매수 -10 아래, T0+40거래일 이내", "compound": false, "decidable": true, "fired": true, "note": "외인20일 n=39 -12.5, n=40 -14.6"},
+    {"n": 3, "text": "VIX 25 초과, T0+40거래일 이내", "compound": false, "decidable": true, "fired": false, "note": "VIX 최고 20.6 (n=28)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "코스피 -10% 아래로 가지 않는 쪽: 구간 최저 -6.7% (n=40)",
+  "taboo": 2,
+  "taboo_note": ""
+}

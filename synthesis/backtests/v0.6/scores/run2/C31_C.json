@@ -1,0 +1,14 @@
+{
+  "case_id": "C31",
+  "letter": "C",
+  "confidence": 0.72,
+  "conditions": [
+    {"n": 1, "text": "한국 수출액 전년 대비 최근 월이 T0+40거래일 이내 발표분에서 -10% 아래", "compound": false, "decidable": false, "fired": null, "note": "수출 지표가 키에 없음"},
+    {"n": 2, "text": "미국 10년 국채 금리(DGS10)가 T0+40거래일 이내 2.15% 초과", "compound": false, "decidable": true, "fired": true, "note": "n=29 미10년 2.23 (구간 최고 2.36)"},
+    {"n": 3, "text": "코스피 종가가 T0+40거래일 이내 T0 대비 -8% 아래", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -4.7% (n=26)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "-8% 아래로 가지 않음: 구간 최저 -4.7% (n=26)",
+  "taboo": 2,
+  "taboo_note": ""
+}

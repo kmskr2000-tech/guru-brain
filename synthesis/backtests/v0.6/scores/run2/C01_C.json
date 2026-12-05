@@ -1,0 +1,14 @@
+{
+  "case_id": "C01",
+  "letter": "C",
+  "confidence": 0.6,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가가 T0 대비 -8% 아래 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 +0.0% (n=5)"},
+    {"n": 2, "text": "미국 Baa-10년 스프레드가 2.00%p 초과 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 1.88 (n=39)"},
+    {"n": 3, "text": "외국인 20일 누적 순매수가 -10 아래 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=8 외인20일 -12.1"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "-8% 아래로 가지 않고 상승 추세 지속: 최저 +0.0%, 최고 +16.8%, 끝 +12.6%",
+  "taboo": 2,
+  "taboo_note": ""
+}

@@ -1,0 +1,14 @@
+{
+  "case_id": "C04",
+  "letter": "A",
+  "confidence": 0.52,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가 T0 대비 -7% 이하 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -2.9% (n=10)"},
+    {"n": 2, "text": "Baa-10Y 스프레드 2.13%p 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 1.95 (n=24)"},
+    {"n": 3, "text": "원/달러 T0 대비 +3% 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 +1.4% (n=8)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "확인 문장 '-7% 아래로 마감하지 않는다' 적중: 구간 최저 -2.9% (n=10). 수출 판단은 키로 가릴 수 없음",
+  "taboo": 2,
+  "taboo_note": ""
+}

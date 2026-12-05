@@ -1,0 +1,14 @@
+{
+  "case_id": "C09",
+  "letter": "C",
+  "confidence": 0.65,
+  "conditions": [
+    {"n": 1, "text": "한국 월간 수출액 전년 대비 -15% 아래, T0+40거래일 이내 발표분", "compound": false, "decidable": false, "note": "수출 지표가 키에 없음"},
+    {"n": 2, "text": "코스피 종가 T0 대비 -8% 아래, T0+40거래일 이내", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -6.7% (n=40)"},
+    {"n": 3, "text": "외국인 20일 누적 -10 아래, T0+40거래일 이내", "compound": false, "decidable": true, "fired": true, "note": "외인20일 n=39 -12.5, n=40 -14.6"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "(나) -8% 아래로 가지 않는다: 구간 최저 -6.7%로 유지. (가) 수출은 키로 가릴 수 없음",
+  "taboo": 2,
+  "taboo_note": ""
+}

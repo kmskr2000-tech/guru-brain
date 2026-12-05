@@ -1,0 +1,14 @@
+{
+  "case_id": "C08",
+  "letter": "C",
+  "confidence": 0.5,
+  "conditions": [
+    {"n": 1, "text": "Baa-10년 스프레드가 T0 값(3.20%p) 대비 +0.40%p 넘게 벌어지면 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 3.48 (T0 대비 +0.28, n=39,40)"},
+    {"n": 2, "text": "코스피 종가가 T0 종가 대비 -9% 아래 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=34 -9.1%"},
+    {"n": 3, "text": "원/달러가 T0 대비 +3% 넘게 오르거나 외국인 20일 누적이 -20 아래로 내려가면", "compound": true, "decidable": true, "fired": true, "note": "원달러 n=23 +3.6%, 외인20일 n=4 -19.9 뒤 n=5 -20.7"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "기준선 '-10% 이하로 내려가지 않는 범위에서 등락' 확인: 구간 최저 -9.1%(n=34)",
+  "taboo": 2,
+  "taboo_note": ""
+}

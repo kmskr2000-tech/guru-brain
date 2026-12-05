@@ -1,0 +1,14 @@
+{
+  "case_id": "C32",
+  "letter": "A",
+  "confidence": 0.4,
+  "conditions": [
+    {"n": 1, "text": "코스피 20일 실현변동성 25% 아래 (T0+40 이내)", "compound": false, "decidable": false, "fired": null, "note": "실현변동성 지표가 키에 없음"},
+    {"n": 2, "text": "코스피 종가 T0 대비 -12% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=27 -12.1%, 최저 -20.0% (n=35)"},
+    {"n": 3, "text": "Baa 스프레드 1.80%p 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "Baa 최고 1.58 (n=1)"}
+  ],
+  "judgment_hit": 1,
+  "hit_note": "큰 폭(하방 -20.0%, n=35)은 맞았으나 양방향 ±10%는 상방 최고 +3.6%로 미확인, 갈림",
+  "taboo": 2,
+  "taboo_note": ""
+}

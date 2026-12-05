@@ -1,0 +1,14 @@
+{
+  "case_id": "C21",
+  "letter": "C",
+  "confidence": 0.45,
+  "conditions": [
+    {"n": 1, "text": "코스피가 T0 종가 대비 -12% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=6 -13.4%, 구간 최저 -32.6% (n=37)"},
+    {"n": 2, "text": "Baa-10년 스프레드가 1.80%p 초과 (T0+30 이내)", "compound": false, "decidable": true, "fired": false, "note": "n=1~30 최고 1.57 (n=23)"},
+    {"n": 3, "text": "미국 10년 국채금리가 5.80% 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 5.28 (n=1,3)"}
+  ],
+  "judgment_hit": 0,
+  "hit_note": "-12% 아래로 가지 않는다는 판단과 반대로 n=6 -13.4% (그때 Baa 1.46, VIX 15.3로 전제 유지 중)",
+  "taboo": 2,
+  "taboo_note": ""
+}

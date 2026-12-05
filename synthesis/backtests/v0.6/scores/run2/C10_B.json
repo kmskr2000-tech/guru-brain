@@ -1,0 +1,14 @@
+{
+  "case_id": "C10",
+  "letter": "B",
+  "confidence": 0.68,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가가 T0+40거래일 이내 T0 대비 -8% 아래", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -3.2% (n=8)"},
+    {"n": 2, "text": "원/달러가 T0+40거래일 이내 T0 대비 +3% 넘게 상승", "compound": false, "decidable": true, "fired": false, "note": "원달러 최고 +2.0% (n=38, n=40)"},
+    {"n": 3, "text": "Baa-10년 스프레드가 T0+40거래일 이내 2.20%p 초과", "compound": false, "decidable": true, "fired": true, "note": "n=9 2.22, n=15 2.26"}
+  ],
+  "judgment_hit": 1,
+  "hit_note": "통로가 빨간불로 안 넘어간다는 판단: 코스피 최저 -3.2%, 원달러 +2.0% 이내로 한국 줄은 유지됐으나 Baa가 1.84→2.26(n=15)으로 스스로 정한 신용 선을 넘어 갈림",
+  "taboo": 2,
+  "taboo_note": ""
+}

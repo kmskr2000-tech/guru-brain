@@ -1,0 +1,14 @@
+{
+  "case_id": "C12",
+  "letter": "A",
+  "confidence": 0.52,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가 T0 대비 -10% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -6.9% (n=28)"},
+    {"n": 2, "text": "미국 Baa-10년 스프레드 2.30%p 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=32 2.31, n=33 2.37"},
+    {"n": 3, "text": "코스피 종가 T0 대비 +10% 위 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 +0.7% (n=1~2)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "(나) -10%~+8% 구간 횡보·하단 시험 확인: 최저 -6.9% (n=28), 최고 +0.7%, 끝 -2.6%; (가) 수출은 키에 없음",
+  "taboo": 2,
+  "taboo_note": ""
+}

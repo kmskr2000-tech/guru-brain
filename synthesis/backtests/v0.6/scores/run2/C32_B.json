@@ -1,0 +1,13 @@
+{
+  "case_id": "C32",
+  "letter": "B",
+  "confidence": 0.52,
+  "conditions": [
+    {"n": 1, "text": "한국 수출액 전년비(최근 월) T0+40 이내 발표분 +40% 아래", "compound": false, "decidable": false, "note": "수출 지표가 키에 없음"},
+    {"n": 2, "text": "코스피 종가가 T0+40 동안 한 번도 T0 대비 ±12% 밖으로 마감하지 않음", "compound": false, "decidable": true, "fired": false, "note": "n=27 -12.1%, n=28 -18.7%로 ±12% 밖 마감 발생"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "(가) 수출은 키로 못 가림. (나) '±12% 밖에서 한 번 이상 마감': n=28 -18.7%, 구간 최저 -20.0% (n=35)로 확인",
+  "taboo": 2,
+  "taboo_note": ""
+}

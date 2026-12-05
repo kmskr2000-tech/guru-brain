@@ -1,0 +1,14 @@
+{
+  "case_id": "C27",
+  "letter": "B",
+  "confidence": 0.7,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가가 T0 종가 대비 -10% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -8.9% (n=15)"},
+    {"n": 2, "text": "외국인 코스피 20일 누적 순매수 0 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=2 외인20일 -1.5, 최저 -36.3 (n=19)"},
+    {"n": 3, "text": "Baa-10년 스프레드 2.00%p 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 1.82 (n=14)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "키로 가릴 수 있는 기준선(-10% 아래로 안 감) 맞음: 최저 -8.9% (n=15). 이익 판단은 키로 못 가림",
+  "taboo": 2,
+  "taboo_note": ""
+}

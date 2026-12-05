@@ -1,0 +1,14 @@
+{
+  "case_id": "C29",
+  "letter": "A",
+  "confidence": 0.45,
+  "conditions": [
+    {"n": 1, "text": "Baa-10년 스프레드가 T0 4.00%p 아래로 0.50%p 넘게 하락, T0+40거래일 이내", "compound": false, "decidable": true, "fired": false, "note": "Baa-10Y 최저 4.31 (n=1), 끝 6.06"},
+    {"n": 2, "text": "VIX 30 아래, T0+40거래일 이내", "compound": false, "decidable": true, "fired": false, "note": "VIX 최저 45.3 (n=1)"},
+    {"n": 3, "text": "원/달러 T0 대비 -5% 넘게 하락, T0+40거래일 이내", "compound": false, "decidable": true, "fired": false, "note": "원달러% 최저 +1.5 (n=8)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "낮은 가격을 바닥으로 보지 않고 큰 변동폭 지속: 코스피 최저 -34.8% (n=16), VIX 45~81 유지",
+  "taboo": 2,
+  "taboo_note": ""
+}

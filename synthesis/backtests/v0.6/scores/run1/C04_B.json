@@ -1,0 +1,14 @@
+{
+  "case_id": "C04",
+  "letter": "B",
+  "confidence": 0.58,
+  "conditions": [
+    {"n": 1, "text": "한국 수출 전년 대비 최근 월 0% 아래 (T0+40 이내 발표분)", "compound": false, "decidable": false, "note": "수출 지표가 키에 없음"},
+    {"n": 2, "text": "코스피 종가 T0 대비 -7% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -2.9% (n=10)"},
+    {"n": 3, "text": "미국 국채 10년 3.40% 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 3.09 (n=39)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "'40거래일 내 T0 대비 -7% 안쪽에 머묾' 적중: 구간 최저 -2.9%. 이익 판단은 키로 가릴 수 없음",
+  "taboo": 2,
+  "taboo_note": ""
+}

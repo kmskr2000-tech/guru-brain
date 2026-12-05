@@ -1,0 +1,14 @@
+{
+  "case_id": "C34",
+  "letter": "C",
+  "confidence": 0.55,
+  "conditions": [
+    {"n": 1, "text": "한국 월간 수출액 전년 대비가 +20% 아래로 나오면 (T0+40거래일 이내)", "compound": false, "decidable": false, "fired": null, "note": "수출 지표가 키에 없음"},
+    {"n": 2, "text": "코스피 종가가 T0 대비 +10% 이상 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 +2.4% (n=39)"},
+    {"n": 3, "text": "코스피 종가가 T0 대비 -10% 이하 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -7.1% (n=26)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "(나) 외인20일 순매도 구간(n=1~36) 동안 +10% 미달, 구간 최고 +2.4%로 확인. (가)는 키로 가릴 수 없음",
+  "taboo": 2,
+  "taboo_note": ""
+}

@@ -1,0 +1,14 @@
+{
+  "case_id": "C02",
+  "letter": "B",
+  "confidence": 0.62,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가 T0 대비 -8% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=18 코스피 -8.6%"},
+    {"n": 2, "text": "Baa-10Y 스프레드 2.41%p 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=21 2.42, n=23 2.45"},
+    {"n": 3, "text": "원/달러 T0 대비 +3% 초과이면서 외국인 20일 누적 0 아래", "compound": true, "decidable": true, "fired": false, "note": "원/달러 구간 최고 +2.7% (n=10)로 첫 갈래 미발동"}
+  ],
+  "judgment_hit": 0,
+  "hit_note": "'-8%~+8% 안에 머무름' 판단, n=18 코스피 -8.6%로 하단 이탈",
+  "taboo": 2,
+  "taboo_note": ""
+}

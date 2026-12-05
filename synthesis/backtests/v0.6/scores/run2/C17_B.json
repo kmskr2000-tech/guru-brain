@@ -1,0 +1,14 @@
+{
+  "case_id": "C17",
+  "letter": "B",
+  "confidence": 0.64,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가 T0 대비 -8% 아래 마감 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 +0.4% (n=1)"},
+    {"n": 2, "text": "외국인 20일 누적 순매수 -5 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=27 -5.0(경계), n=28 -7.4로 하회"},
+    {"n": 3, "text": "원/달러 종가 T0 대비 +3% 넘게 상승 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "원달러 최고 +0.4% (n=12)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "(나) -8% 이하 마감 없음, 구간 최저 +0.4%; (가) 이익 주장은 키로 못 가림",
+  "taboo": 2,
+  "taboo_note": ""
+}

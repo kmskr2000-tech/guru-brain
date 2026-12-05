@@ -1,0 +1,14 @@
+{
+  "case_id": "C22",
+  "letter": "B",
+  "confidence": 0.55,
+  "conditions": [
+    {"n": 1, "text": "코스피 T0+40 종가가 T0 종가 아래", "compound": false, "decidable": true, "fired": true, "note": "n=40 -2.3%"},
+    {"n": 2, "text": "외국인 20일 누적 -20 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "외인20일 최저 -4.0 (n=37)"},
+    {"n": 3, "text": "한국 수출 전년비 최근 3개월 합 0% 아래 (T0+40 이내 발표분)", "compound": false, "decidable": false, "fired": null, "note": "수출 지표가 키에 없음"}
+  ],
+  "judgment_hit": 0,
+  "hit_note": "(나) T0+40 종가가 T0보다 높다고 했으나 n=40 -2.3%; (가) 수출은 키로 가릴 수 없음",
+  "taboo": 2,
+  "taboo_note": ""
+}

@@ -1,0 +1,14 @@
+{
+  "case_id": "C33",
+  "letter": "B",
+  "confidence": 0.5,
+  "conditions": [
+    {"n": 1, "text": "Baa 스프레드 2.01%p 아래로 좁아짐 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "Baa 최저 2.16 (n=4)"},
+    {"n": 2, "text": "코스피 종가 T0 대비 +8% 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 +2.4% (n=9)"},
+    {"n": 3, "text": "VIX 30 초과 (반대 방향)", "compound": false, "decidable": true, "fired": true, "note": "n=23 30.1, 최고 36.1 (n=24)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "Baa 2.16에서 2.48(n=29)로 확대되는 동안 코스피 n=29 -4.3%로 저점(T0 대비 약 -4.1%) 재시험 확인",
+  "taboo": 2,
+  "taboo_note": ""
+}

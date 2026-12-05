@@ -1,0 +1,14 @@
+{
+  "case_id": "C30",
+  "letter": "C",
+  "confidence": 0.55,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가 T0 대비 -8% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=14 -8.9%, n=15 -8.1%"},
+    {"n": 2, "text": "Baa-10Y 3.24%p 초과 (T0+30 이내)", "compound": false, "decidable": true, "fired": false, "note": "n=1~30 Baa 최고 3.20 (n=16); 3.29는 n=39로 기한 밖"},
+    {"n": 3, "text": "외국인 20일 누적 순매수 -25 아래 (T0+30 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=17 외인20일 -25.6, n=26 -31.1"}
+  ],
+  "judgment_hit": 0,
+  "hit_note": "(가) 이익은 키로 못 가림. (나) '-8% 아래로 내려가지 않음': n=14 -8.9%로 반대",
+  "taboo": 2,
+  "taboo_note": ""
+}

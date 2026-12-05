@@ -1,0 +1,14 @@
+{
+  "case_id": "C16",
+  "letter": "C",
+  "confidence": 0.55,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가가 T0 종가 대비 -20% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 +0.0% (n=4)"},
+    {"n": 2, "text": "원/달러 T0 대비 +3% 초과 상승 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "원달러 구간 최고 +0.0% (n=1)"},
+    {"n": 3, "text": "외국인 코스피 20일 누적 순매수 -30 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "외인20일 최저 -16.4 (n=32)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "-20% 기준선 미도달: 구간 최저 +0.0%, 끝 +11.4%. 이익 판단은 키로 못 가림",
+  "taboo": 2,
+  "taboo_note": ""
+}

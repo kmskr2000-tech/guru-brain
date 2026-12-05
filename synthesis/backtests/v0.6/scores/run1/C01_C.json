@@ -1,0 +1,14 @@
+{
+  "case_id": "C01",
+  "letter": "C",
+  "confidence": 0.52,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가 T0 대비 -8% 아래 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 +0.0% (n=5)"},
+    {"n": 2, "text": "미국 10년 실질금리 T0 대비 +0.50%p 초과 상승 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 2.83 (n=6), n=1 2.55 기준 +0.28%p 수준으로 기준과 멂"},
+    {"n": 3, "text": "코스피 종가 T0 대비 +8% 초과 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=24 +8.4%, 최고 +16.8% (n=36)"}
+  ],
+  "judgment_hit": 0,
+  "hit_note": "-8%~+8% 박스에서 끝난다고 했으나 T0+40 +12.6%로 상단 이탈",
+  "taboo": 2,
+  "taboo_note": ""
+}

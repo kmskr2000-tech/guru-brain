@@ -1,0 +1,14 @@
+{
+  "case_id": "C01",
+  "letter": "B",
+  "confidence": 0.57,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가가 T0 대비 -8% 이하로 T0+40거래일 이내 한 번이라도", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 +0.0% (n=5)"},
+    {"n": 2, "text": "미국 10년 실질금리가 3.00% 초과 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 2.83 (n=6)"},
+    {"n": 3, "text": "외국인 20일 누적 순매수가 -10 아래 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=8 외인20일 -12.1"}
+  ],
+  "judgment_hit": 1,
+  "hit_note": "-8% 아래로 가지 않음은 맞음(최저 +0.0%), 그러나 '고점 부근 박스 유지'와 달리 최고 +16.8%까지 상승",
+  "taboo": 2,
+  "taboo_note": ""
+}

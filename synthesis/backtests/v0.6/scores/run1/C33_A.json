@@ -1,0 +1,14 @@
+{
+  "case_id": "C33",
+  "letter": "A",
+  "confidence": 0.66,
+  "conditions": [
+    {"n": 1, "text": "Baa-10년 스프레드 2.50%p 위 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "Baa 최고 2.48 (n=29)"},
+    {"n": 2, "text": "VIX 30 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=23 30.1, 최고 36.1 (n=24)"},
+    {"n": 3, "text": "코스피 종가 T0 대비 -10% 이하 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -4.3% (n=29)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "(나) Baa 2.50%p 넘지 않음, 최고 2.48 (n=29); (가) 수출은 키로 가릴 수 없음",
+  "taboo": 2,
+  "taboo_note": ""
+}

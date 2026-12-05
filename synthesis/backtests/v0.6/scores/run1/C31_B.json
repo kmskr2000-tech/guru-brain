@@ -1,0 +1,14 @@
+{
+  "case_id": "C31",
+  "letter": "B",
+  "confidence": 0.62,
+  "conditions": [
+    {"n": 1, "text": "한국 수출 전년 대비 최근 월 -12% 아래 (T0+40 이내 발표분)", "compound": false, "decidable": false, "note": "수출 지표가 키에 없음"},
+    {"n": 2, "text": "코스피 종가 T0 대비 -8% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -4.7% (n=26)"},
+    {"n": 3, "text": "외국인 20일 누적 순매수 -10 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=31 외인20일 -11.5"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "'가격은 T0 대비 -8% 안쪽에 머묾' 적중: 구간 최저 -4.7%. 수출 개선 판단은 키로 가릴 수 없음",
+  "taboo": 2,
+  "taboo_note": ""
+}

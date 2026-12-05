@@ -1,0 +1,14 @@
+{
+  "case_id": "C17",
+  "letter": "A",
+  "confidence": 0.7,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가 T0 대비 -7% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 +0.4% (n=1)"},
+    {"n": 2, "text": "외국인 20일 누적 순매수 -10 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=29 외인20일 -11.0, n=40 -26.5"},
+    {"n": 3, "text": "Baa-10Y 스프레드 1.95%p 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "Baa-10Y 최고 1.66 (n=4)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "코스피 최저 +0.4%로 -7% 미도달, Baa 최고 1.66, VIX 최고 18.9로 정상 범위 유지",
+  "taboo": 2,
+  "taboo_note": ""
+}

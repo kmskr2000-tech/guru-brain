@@ -1,0 +1,14 @@
+{
+  "case_id": "C27",
+  "letter": "C",
+  "confidence": 0.55,
+  "conditions": [
+    {"n": 1, "text": "코스피 T0 종가 대비 -8% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=14 -8.7%, 최저 -8.9% (n=15)"},
+    {"n": 2, "text": "외국인 20일 누적 순매수 0 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=2 외인20일 -1.5, 최저 -36.3 (n=19)"},
+    {"n": 3, "text": "Baa-10년 스프레드 T0 대비 +0.25%p 초과(1.94%p 초과) (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 1.82 (n=14)"}
+  ],
+  "judgment_hit": 1,
+  "hit_note": "방향 유보한 '지속 또는 되돌림' 판단은 회색: 되돌림 -8.9%(n=15) 뒤 끝 -0.2%로 상승 지속은 없었고, 전제한 외국인 유입은 n=2부터 순매도로 반전",
+  "taboo": 2,
+  "taboo_note": ""
+}

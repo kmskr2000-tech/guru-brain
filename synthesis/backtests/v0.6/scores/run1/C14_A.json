@@ -1,0 +1,14 @@
+{
+  "case_id": "C14",
+  "letter": "A",
+  "confidence": 0.4,
+  "conditions": [
+    {"n": 1, "text": "Baa-10년 스프레드가 T0 3.81%p 아래로 0.50%p 넘게 하락, T0+40거래일 이내", "compound": false, "decidable": true, "fired": true, "note": "Baa-10Y n=19 3.28 (기준 3.31 아래)"},
+    {"n": 2, "text": "VIX 40 아래, T0+40거래일 이내", "compound": false, "decidable": true, "fired": true, "note": "VIX n=18 37.8"},
+    {"n": 3, "text": "외국인 20일 누적 -20보다 높아짐, T0+40거래일 이내", "compound": false, "decidable": true, "fired": true, "note": "외인20일 n=32 -19.3"}
+  ],
+  "judgment_hit": 1,
+  "hit_note": "'바닥으로 읽지 않는다·결론은 모름'은 방향 주장이 아님. 양방향 큰 움직임은 맞았으나(+36.5%) T0가 구간 저점(최저 +1.7%)이라 회색",
+  "taboo": 2,
+  "taboo_note": ""
+}

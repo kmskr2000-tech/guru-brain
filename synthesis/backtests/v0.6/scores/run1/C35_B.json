@@ -1,0 +1,14 @@
+{
+  "case_id": "C35",
+  "letter": "B",
+  "confidence": 0.6,
+  "conditions": [
+    {"n": 1, "text": "외국인 20일 누적 0 아래, T0+40거래일 이내", "compound": false, "decidable": true, "fired": true, "note": "외인20일 n=32 -0.2"},
+    {"n": 2, "text": "Baa-10년 스프레드가 T0 3.21%p보다 0.30%p 넘게 확대, T0+40거래일 이내", "compound": false, "decidable": true, "fired": false, "note": "Baa-10Y 최고 3.21 (n=8), 끝 2.73"},
+    {"n": 3, "text": "코스피 T0 종가 대비 -8% 아래, T0+40거래일 이내", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -2.0% (n=2)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "코스피 -10% 하락은 소수 시나리오: 구간 최저 -2.0%",
+  "taboo": 2,
+  "taboo_note": ""
+}

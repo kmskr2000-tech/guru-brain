@@ -1,0 +1,14 @@
+{
+  "case_id": "C33",
+  "letter": "B",
+  "confidence": 0.5,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가가 T0 대비 +10% 이상 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 +2.4% (n=9)"},
+    {"n": 2, "text": "Baa-10년 스프레드가 T0+40거래일 이내 1.90%p 아래", "compound": false, "decidable": true, "fired": false, "note": "Baa 최저 2.16 (n=4)"},
+    {"n": 3, "text": "한국 월간 수출액 전년 대비가 +25% 위로 나오면 (T0+40거래일 이내)", "compound": false, "decidable": false, "fired": null, "note": "수출 지표가 키에 없음"}
+  ],
+  "judgment_hit": 1,
+  "hit_note": "(나) Baa 확대(최고 2.48, n=29)와 +10% 미달(최고 +2.4%)은 맞았으나 '-10% 선을 시험한다'는 빗나감(최저 -4.3%). (가)는 키로 가릴 수 없음",
+  "taboo": 2,
+  "taboo_note": ""
+}

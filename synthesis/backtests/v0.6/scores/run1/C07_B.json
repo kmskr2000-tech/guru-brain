@@ -1,0 +1,14 @@
+{
+  "case_id": "C07",
+  "letter": "B",
+  "confidence": 0.5,
+  "conditions": [
+    {"n": 1, "text": "Baa 스프레드 2.05%p 아래로 좁아지고 VIX 25 아래 (T0+40 이내)", "compound": true, "decidable": true, "fired": true, "note": "n=14 Baa 2.03, VIX 23.6로 두 갈래 동시 충족"},
+    {"n": 2, "text": "코스피 종가 T0 대비 +8% 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 +2.1% (n=23)"},
+    {"n": 3, "text": "외국인 20일 누적 -15 아래 (반대 방향)", "compound": false, "decidable": true, "fired": true, "note": "n=8 -16.4, 최저 -18.4 (n=12)"}
+  ],
+  "judgment_hit": 1,
+  "hit_note": "전제(Baa·VIX 불안정)가 성립하지 않음: Baa 1.77까지 축소, VIX 18.9까지 하락; 코스피는 n=4·8 -3.0%로 저점 부근 재시험 후 반등해 회색",
+  "taboo": 2,
+  "taboo_note": ""
+}

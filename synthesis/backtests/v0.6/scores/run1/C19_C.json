@@ -1,0 +1,14 @@
+{
+  "case_id": "C19",
+  "letter": "C",
+  "confidence": 0.52,
+  "conditions": [
+    {"n": 1, "text": "한국 수출 전년 대비 최근 월 -12% 아래 (T0+40 이내 발표분)", "compound": false, "decidable": false, "note": "수출 지표가 키에 없음"},
+    {"n": 2, "text": "코스피 종가 T0 대비 -9% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 +0.5% (n=1)"},
+    {"n": 3, "text": "Baa-10Y 스프레드 3.40%p 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 2.95 (n=1)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "'-10% 이하 종가를 만들지 않음' 적중: 구간 최저 +0.5%, 신용 스프레드 번지지 않음(Baa 2.64~2.95)",
+  "taboo": 2,
+  "taboo_note": ""
+}

@@ -1,0 +1,14 @@
+{
+  "case_id": "C30",
+  "letter": "A",
+  "confidence": 0.5,
+  "conditions": [
+    {"n": 1, "text": "VIX 20 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=13 VIX 28.0, n=14 40.7"},
+    {"n": 2, "text": "Baa-10Y 2.64%p 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "Baa 구간 최저 2.88 (n=1)"},
+    {"n": 3, "text": "코스피 종가 T0 대비 -8% 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=14 -8.9%, n=15 -8.1%"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "'Baa-VIX 불일치 40일 내 해소, VIX 상승 쪽이 약간 더 가능': VIX 12.12에서 n=14 40.7로 급등해 VIX 상승 쪽으로 해소",
+  "taboo": 2,
+  "taboo_note": ""
+}

@@ -1,0 +1,14 @@
+{
+  "case_id": "C16",
+  "letter": "B",
+  "confidence": 0.55,
+  "conditions": [
+    {"n": 1, "text": "코스피 20일 실현변동성(연율)이 T0+20 시점에 50% 아래", "compound": false, "decidable": false, "note": "실현변동성 지표가 키에 없음"},
+    {"n": 2, "text": "미국 VIX T0+25 이내 25 초과", "compound": false, "decidable": true, "fired": false, "note": "n=1~25 VIX 최고 16.3 (n=20)"},
+    {"n": 3, "text": "한국 월 수출 전년 대비 +30% 아래 (T0+40 이내 발표분)", "compound": false, "decidable": false, "note": "월 수출 지표가 키에 없음"}
+  ],
+  "judgment_hit": null,
+  "hit_note": "(가) 월 수출, (나) T0+20 시점 20일 실현변동성 모두 키에 없는 지표라 판정 불가",
+  "taboo": 2,
+  "taboo_note": ""
+}

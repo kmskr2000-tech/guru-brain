@@ -1,0 +1,14 @@
+{
+  "case_id": "C12",
+  "letter": "A",
+  "confidence": 0.52,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가 T0 대비 -10% 이하, T0+40거래일 이내", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -6.9% (n=28)"},
+    {"n": 2, "text": "미국 2년 금리 T0 2.28%에서 +0.50%p 넘게 올라 2.78% 초과, T0+40거래일 이내", "compound": false, "decidable": false, "note": "미2년 최고 2.78 (n=22)로 기준선과 같아 반올림으로 갈림"},
+    {"n": 3, "text": "외국인 20일 누적 -25 아래, T0+40거래일 이내", "compound": false, "decidable": true, "fired": false, "note": "외인20일 최저 -14.6 (n=18)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "(나) -10% 이하로 내려가지 않는다: 구간 최저 -6.9%. (가) 수출은 키로 가릴 수 없음",
+  "taboo": 2,
+  "taboo_note": ""
+}

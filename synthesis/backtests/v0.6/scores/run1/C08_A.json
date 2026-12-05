@@ -1,0 +1,14 @@
+{
+  "case_id": "C08",
+  "letter": "A",
+  "confidence": 0.52,
+  "conditions": [
+    {"n": 1, "text": "Baa-10년 스프레드 3.50%p 위 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 3.48 (n=39·40)"},
+    {"n": 2, "text": "외국인 20일 누적 -20 아래 (T0+30거래일 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=5 외인20일 -20.7 (최저 -25.8, n=12)"},
+    {"n": 3, "text": "원/달러 T0 대비 +3% 초과 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=23 +3.6% (최고 +5.1%, n=33)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "Baa 최고 3.48로 +0.30%p 미만 확대, 그동안 코스피 최저 -9.1%(n=34)로 -10% 안쪽 유지",
+  "taboo": 2,
+  "taboo_note": ""
+}

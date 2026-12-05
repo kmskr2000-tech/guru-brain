@@ -1,0 +1,14 @@
+{
+  "case_id": "C21",
+  "letter": "A",
+  "confidence": 0.52,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가가 T0+40 이내 T0 대비 +12% 이상", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 +0.5% (n=1)"},
+    {"n": 2, "text": "코스피 종가가 T0+40 이내 T0 대비 -12% 이하", "compound": false, "decidable": true, "fired": true, "note": "n=6 -13.4%, 구간 최저 -32.6% (n=37)"},
+    {"n": 3, "text": "Baa-10년 스프레드가 T0+40 이내 1.80%p 이상", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 1.63 (n=37,38)"}
+  ],
+  "judgment_hit": 0,
+  "hit_note": "-12%~+12% 박스 판단과 반대로 n=6 -13.4% 이탈, 구간 최저 -32.6%",
+  "taboo": 2,
+  "taboo_note": ""
+}

@@ -1,0 +1,14 @@
+{
+  "case_id": "C32",
+  "letter": "A",
+  "confidence": 0.4,
+  "conditions": [
+    {"n": 1, "text": "코스피 실현변동성(20일, 연율) 20% 아래 (T0+40 이내)", "compound": false, "decidable": false, "note": "실현변동성 지표가 키에 없음"},
+    {"n": 2, "text": "Baa-10Y 1.89%p 초과 (T0+40 이내)", "compound": false, "decidable": true, "fired": false, "note": "Baa 구간 최고 1.58 (n=1)"},
+    {"n": 3, "text": "외국인 20일 누적 순매수 -20 아래 (T0+40 이내)", "compound": false, "decidable": true, "fired": true, "note": "n=24 외인20일 -20.1, n=26 -24.9"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "'±10% 선을 넘는 날 하나 이상, 방향 모름': n=26 -11.7%, 구간 최저 -20.0% (n=35)로 확인",
+  "taboo": 2,
+  "taboo_note": ""
+}

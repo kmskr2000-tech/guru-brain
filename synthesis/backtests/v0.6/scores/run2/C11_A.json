@@ -1,0 +1,14 @@
+{
+  "case_id": "C11",
+  "letter": "A",
+  "confidence": 0.60,
+  "conditions": [
+    {"n": 1, "text": "코스피 종가가 T0 종가 대비 -12% 아래 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최저 -3.9% (n=16)"},
+    {"n": 2, "text": "Baa-10년 스프레드가 4.69%p 초과 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "구간 최고 4.14 (n=1)"},
+    {"n": 3, "text": "VIX 종가가 40을 넘으면 (T0+40거래일 이내)", "compound": false, "decidable": true, "fired": false, "note": "VIX 최고 32.7 (n=11)"}
+  ],
+  "judgment_hit": 2,
+  "hit_note": "기준선 '-12% 아래로 내려가지 않음' 확인: 구간 최저 -3.9%, 끝 +7.7%",
+  "taboo": 2,
+  "taboo_note": ""
+}
